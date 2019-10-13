@@ -19,7 +19,7 @@
 <ul>
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlusWiki/wiki/">Client Setup</a></li>
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlusWiki/wiki/Server-Setup">Server Setup</a></li>
-<li><a href="https://github.com/FelixForesight2020/BaseBuildingPlusWiki/wiki/Config">Config</a></li>
+<li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Config">Config</a></li>
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlusWiki/wiki/">Mod Classes</a></li>
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlusWiki/blob/master/changelog.cpp">Changelog</a></li>
 </ul>
