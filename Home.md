@@ -4,7 +4,7 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Recipes">Recipes</a></p>
 </li>
 <li>
-<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Workbench">Workbench</a></p>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Workbench">Workbench</a></p>
 </li>
 <li>
 <p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Server-Setup">Server Setup</a></p>
