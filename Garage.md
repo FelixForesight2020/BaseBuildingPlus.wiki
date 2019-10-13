@@ -48,7 +48,3 @@ With a hammer in your hand, the prompt "Install Wall will pop up.</strong></p>
 <strong>Everything is done besides the doors, place 20 nails and 5 sheet metal into the inventory, with a hammer in your hand the prompt "Install Doors" will pop up.</strong></p>
 </li>
 </ol>
-
-        </div>
-
-    </div>
