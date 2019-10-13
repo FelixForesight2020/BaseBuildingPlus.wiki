@@ -1,17 +1,30 @@
-Welcome to the BaseBuildingPlus wiki!
+         Welcome to the BaseBuildingPlusWiki wiki!
+<ul>
+<li>
+<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Recipes">Recipes</a></p>
+</li>
+<li>
+<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Workbench">Workbench</a></p>
+</li>
+<li>
+<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Server-Setup">Server Setup</a></p>
+</li>
+<li>
+<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Snapping">Snapping</a></p>
+</li>
+<li>
+<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Safe">Safe</a></p>
+</li>
+<li>
+<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Garage">Garage</a></p>
+</li>
+<li>
+<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Vault">Vault</a></p>
+</li>
+<li>
+<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Spirit-Level">Spirit Level</a></p>
+</li>
+</ul>
 
-Recipes
-
-Server Setup
-
-Safe
-
-Garage
-
-Workbench
-
-Snapping
-
-Spirit Level
-
-Config
+ 
+        
