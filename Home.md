@@ -13,7 +13,7 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Snapping">Snapping</a></p>
 </li>
 <li>
-<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Safe">Safe</a></p>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Safe">Safe</a></p>
 </li>
 <li>
 <p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Garage">Garage</a></p>
