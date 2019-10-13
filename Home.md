@@ -19,7 +19,7 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Garage">Garage</a></p>
 </li>
 <li>
-<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Vault">Vault</a></p>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Vault">Vault</a></p>
 </li>
 <li>
 <p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Spirit-Level">Spirit Level</a></p>
