@@ -1,7 +1,7 @@
          Welcome to the BaseBuildingPlusWiki wiki!
 <ul>
 <li>
-<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Recipes">Recipes</a></p>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Recipes">Recipes</a></p>
 </li>
 <li>
 <p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Workbench">Workbench</a></p>
