@@ -22,7 +22,7 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Vault">Vault</a></p>
 </li>
 <li>
-<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Spirit-Level">Spirit Level</a></p>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Spirit-Level">Spirit Level</a></p>
 </li>
 </ul>
 
