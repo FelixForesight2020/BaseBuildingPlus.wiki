@@ -10,7 +10,7 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Setup">Server Setup</a></p>
 </li>
 <li>
-<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Snapping">Snapping</a></p>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Snapping">Snapping</a></p>
 </li>
 <li>
 <p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Safe">Safe</a></p>
