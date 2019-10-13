@@ -7,7 +7,7 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Workbench">Workbench</a></p>
 </li>
 <li>
-<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Server-Setup">Server Setup</a></p>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Setup">Server Setup</a></p>
 </li>
 <li>
 <p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Snapping">Snapping</a></p>
