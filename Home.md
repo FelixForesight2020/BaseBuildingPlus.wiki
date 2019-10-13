@@ -16,7 +16,7 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Safe">Safe</a></p>
 </li>
 <li>
-<p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Garage">Garage</a></p>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Garage">Garage</a></p>
 </li>
 <li>
 <p><a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Vault">Vault</a></p>
