@@ -11,12 +11,12 @@
 ![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202230_1.jpg)
 
 # Zeleno's Location
-**2259.967285 185.386688 5228.343262**
+**2259.967285 5228.343262**
 ![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202401_1.jpg)
 ![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202413_1.jpg)
 
 # Solnechny's Location
-**13320.810547 9.184664 6120.320313**
+**13320.810547 6120.320313**
 ![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202505_1.jpg)
 ![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202515_1.jpg)
 
