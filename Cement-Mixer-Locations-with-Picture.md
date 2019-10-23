@@ -1,0 +1,41 @@
+# **DO NOT GO OFF IN-GAME MAP COORDS**
+
+# Electro's Location
+**x=10054.915039 y=1824.814575**
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202021_1.jpg)
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202032_1.jpg)
+
+# Cherno's Location
+**8025.974121 3112.555664**
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202219_1.jpg)
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202230_1.jpg)
+
+# Zeleno's Location
+**2259.967285 185.386688 5228.343262**
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202401_1.jpg)
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202413_1.jpg)
+
+# Solnechny's Location
+**13320.810547 9.184664 6120.320313**
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202505_1.jpg)
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202515_1.jpg)
+
+# Novo's Location
+**11916.333008 14286.380859**
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202713_1.jpg)
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202733_1.jpg)
+
+# Severograd's Location
+**8005.100098 12594.500000**
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202855_1.jpg)
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202902_1.jpg)
+
+# NWAF's Location
+**5216.392578 9886.897461**
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022203022_1.jpg)
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022203030_1.jpg)
+
+# Topolniki's Location
+**2943.952881 12637.526367**
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022203207_1.jpg)
+![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022203215_1.jpg)
