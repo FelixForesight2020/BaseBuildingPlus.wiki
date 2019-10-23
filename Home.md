@@ -24,6 +24,9 @@
 <li>
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Spirit-Level">Spirit Level</a></p>
 </li>
+<li>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Cement-Mixer-Locations-with-Picture">Cement Mixer Locations</a></p>
+</li>
 </ul>
 
  
