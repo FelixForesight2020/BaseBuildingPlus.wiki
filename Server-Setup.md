@@ -7,5 +7,5 @@ IMPORTANT: Remove the init.c code or restore your original file before the next 
 <li>Add a folder called "BBP" to the server profile</li>
 <li>inside ServerProfile/BBP add a file called "PlayerStatsDatabase.txt"</li>
 <li>inside ServerProfile/BBP add a file called "config.txt". If the config.txt is missing the mod creates one automaticly on the first restart with default values.</li>
-<li>put all the default values into the "config.txt" and then you can edit them - <a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Config">Instructions</a>
+<li>put all the default values into the "config.txt" and then you can edit them - <a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Config">Instructions</a>
 </li>
