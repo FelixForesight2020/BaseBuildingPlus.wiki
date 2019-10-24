@@ -1,4 +1,4 @@
-**#   **_DO NOT GO OFF IN-GAME MAP COORDS_
+# _**`DO NOT GO OFF IN-GAME MAP COORDS`**_ 
 ***
 
 ## Electro's Location
