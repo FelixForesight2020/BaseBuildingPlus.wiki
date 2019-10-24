@@ -237,7 +237,7 @@
 </tr>
 </tbody>
 </table>
-<p>More information about the workbench can be found on the <a href="https://github.com/mrw00kie/BaseBuildingPlusWiki/wiki/Workbench">Workbench page</a>.</p>
+<p>More information about the workbench can be found on the <a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Workbench">Workbench page</a>.</p>
 <hr>
 <hr>
 <h2>
