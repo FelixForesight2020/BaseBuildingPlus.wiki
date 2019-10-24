@@ -1,4 +1,4 @@
-         ** Welcome to the BaseBuildingPlusWiki wiki!**
+**Welcome to the BaseBuildingPlusWiki wiki!**
 <ul>
 <li>
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Recipes">Recipes Text</a></p>
