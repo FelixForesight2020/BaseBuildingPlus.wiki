@@ -1,4 +1,4 @@
-**Special thanks to Kogne#9920 for his work on these photos.**
+**Special thanks to Kogne for his work on these photos.**
 
 > ![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/1710977250_preview_Craft_Base.jpg)
 
