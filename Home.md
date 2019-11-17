@@ -1,7 +1,7 @@
 **Welcome to the BaseBuildingPlusWiki wiki!**
 <ul>
 <li>
-<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Recipes-Text">Recipes Text</a></p>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Crafting-Recipes">Crafting Recipes</a></p>
 </li>
 <li>
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Recipes-Pictures">Recipes Pictures</a></p>
