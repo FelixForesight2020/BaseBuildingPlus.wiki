@@ -7,7 +7,7 @@
 ### 5. Use the mouse wheel to rotate the object into place.
 ### 6. Deploy the object.
 
-## If these steps are no clear watch this video for a visual.
+## If these steps are not clear, watch this video for a visual.
 ### [Youtube Link](https://youtu.be/F3FOUWMT03Y?t=49)
 
 ### Quick tips
