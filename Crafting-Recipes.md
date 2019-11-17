@@ -53,14 +53,14 @@ Building Kits</h2>
 <td>Building Kits</td>
 <td>0</td>
 <td>0</td>
-<td>3</td>
+<td>5</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
 </tr>
 </tbody>
 </table>
-<p>To craft all the kits during the test place more than 3 nails into the workbench inventory and click the kit you want. THIS IS ONLY DURING FOR THE TESTING PHASE ONCE WE OFFICALLY UPDATE ALL KITS WILL HAVE THEIR CORRECT MATERIALS REQUIRED!</p>
+<p>To craft all the kits during the test place more than 5 nails into the workbench inventory and click the kit you want. THIS IS ONLY DURING FOR THE TESTING PHASE ONCE WE OFFICALLY UPDATE ALL KITS WILL HAVE THEIR CORRECT MATERIALS REQUIRED!</p>
 <hr>
 <table>
 <thead>
