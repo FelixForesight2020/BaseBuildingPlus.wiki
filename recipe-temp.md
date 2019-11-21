@@ -18,6 +18,7 @@ Workbench</h2>
 </tbody>
 </table>
 <p>WorkBench is used to craft all of the BBP kits press K, key by default, with the BBP blueprint attached to the workbench to open the overly simple UI.</p>
+<hr>
 <table>
 <thead>
 <tr>
@@ -156,6 +157,9 @@ T2 Wall</h2>
 <td>10</td>
 <td>3</td>
 </tr>
+</tbody>
+</table>
+<hr>
 <table>
 <thead>
 <tr>
@@ -198,6 +202,9 @@ T2 Wall</h2>
 <td>10</td>
 <td>0</td>
 </tr>
+</tbody>
+</table>
+<hr>
 <table>
 <thead>
 <tr>
@@ -271,6 +278,9 @@ T2 Wall</h2>
 <td>5</td>
 <td>2</td>
 </tr>
+</tbody>
+</table>
+<hr>
 <table>
 <thead>
 <tr>
@@ -305,6 +315,9 @@ T2 Wall</h2>
 <td>0</td>
 <td>1</td>
 </tr>
+</tbody>
+</table>
+<hr>
 <table>
 <thead>
 <tr>
@@ -385,6 +398,9 @@ T2 Wall</h2>
 <td>10</td>
 <td>3</td>
 </tr>
+</tbody>
+</table>
+<hr>
 <table>
 <thead>
 <tr>
@@ -427,6 +443,9 @@ T2 Wall</h2>
 <td>3</td>
 <td>0</td>
 </tr>
+</tbody>
+</table>
+<hr>
 <table>
 <thead>
 <tr>
