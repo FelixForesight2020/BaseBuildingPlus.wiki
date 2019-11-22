@@ -80,7 +80,7 @@ Building Storage
 </tr>
 </tbody>
 </table>
-<p>holds 4 stacks of logs and 13 stacks of planks, x stack of nails</p>
+<p>Holds 4 stacks of logs, 13 stacks of planks, and x stack of nails</p>
 <hr>
 <table>
 <thead>
