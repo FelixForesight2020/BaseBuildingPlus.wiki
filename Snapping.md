@@ -11,7 +11,6 @@
 ### [Youtube Link](https://youtu.be/F3FOUWMT03Y?t=49)
 
 ### Quick tips
-* Place all objects using the BBP hologram behavior that you want to be snapped to, see video link above for a visual @0:55, the BBP hologram behavior is on by default.
 * All custom key bindings from BBP are toggleable in the key bindings menu.
 * Red side of the hologram is the inside, able to build, dismantle from this side.
 * More tips will come.
