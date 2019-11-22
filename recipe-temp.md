@@ -62,7 +62,7 @@ BBP Kits</h2>
 <thead>
 <tr>
 <h2>
-Wood Storage
+Building Storage
 </h2>
 <table>
 <thead>
@@ -74,13 +74,13 @@ Wood Storage
 </thead>
 <tbody>
 <tr>
-<td>Wood Storage</td>
+<td>Building Storage</td>
 <td>10</td>
 <td>20</td>
 </tr>
 </tbody>
 </table>
-<p>holds 4 stacks of logs and 13 stacks of planks</p>
+<p>holds 4 stacks of logs and 13 stacks of planks, x stack of nails</p>
 <hr>
 <table>
 <thead>
