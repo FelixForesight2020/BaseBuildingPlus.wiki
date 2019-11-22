@@ -5,7 +5,7 @@
 ### 3. Step away from the object, press the ESC key or Exit button to close the wheel.
 ### 4. Left-click so you can see the hologram of the object, now press B again and click any of the snapping icons on the wheel to then find the snapping point you're looking for.
 ### 5. Use the mouse wheel to rotate the object into place.
-### 6. Deploy the object.
+### 6. Place the object.
 
 ## If these steps are not clear, watch this video for a visual.
 ### [Youtube Link](https://youtu.be/F3FOUWMT03Y?t=49)
