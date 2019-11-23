@@ -31,6 +31,7 @@ BBP Kits</h2>
 <tr>
 <th>Kit Type</th>
 <th>Planks</th>
+<th>Nails</th>
 <th>Sheet Metal</th>
 <th>Concrete Bricks</th>
 </tr>
@@ -39,17 +40,20 @@ BBP Kits</h2>
 <tr>
 <td>T1 Kits</td>
 <td>5</td>
+<td>5</td>
 <td>0</td>
 <td>0</td>
 </tr>
 <tr>
 <td>T2 Kits</td>
 <td>0</td>
-<td>2</td>
+<td>5</td>
+<td>1</td>
 <td>0</td>
 </tr>
 <tr>
 <td>T3 Kits</td>
+<td>0</td>
 <td>0</td>
 <td>0</td>
 <td>1</td>
