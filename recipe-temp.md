@@ -505,15 +505,9 @@ T2 Wall</h2>
 </thead>
 <tbody>
 <tr>
-<td>Frame</td>
+<td>Wooden Roof</td>
 <td>2</td>
-<td>10</td>
-<td>16</td>
-</tr>
-<tr>
-<td>Planks</td>
-<td>0</td>
-<td>10</td>
+<td>15</td>
 <td>20</td>
 </tr>
 </tbody>
@@ -535,18 +529,11 @@ T2 Wall</h2>
 </thead>
 <tbody>
 <tr>
-<td>Frame</td>
+<td>Metal Roof</td>
 <td>2</td>
-<td>10</td>
-<td>16</td>
-<td>0</td>
-</tr>
-<tr>
-<td>Metal Plates</td>
-<td>0</td>
-<td>0</td>
+<td>5</td>
 <td>20</td>
-<td>6</td>
+<td>5</td>
 </tr>
 </tbody>
 </table>
@@ -562,7 +549,6 @@ T2 Wall</h2>
 <th>Wooden Logs</th>
 <th>Planks</th>
 <th>Nails</th>
-<th>Sheet Metal</th>
 <th>Pile of Concrete Bricks</th>
 <th>Mortar Mix</th>
 <th>Upgrade Tool</th>
@@ -570,24 +556,13 @@ T2 Wall</h2>
 </thead>
 <tbody>
 <tr>
-<td>Frame</td>
+<td>Concrete Roof</td>
 <td>2</td>
-<td>10</td>
-<td>16</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>Hatchet/Hammer</td>
-</tr>
-<tr>
-<td>Concrete Wall</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
+<td>5</td>
+<td>15</td>
 <td>2</td>
 <td>1</td>
-<td>Shovel</td>
+<td>Hatchet/Hammer</td>
 </tr>
 </tbody>
 </table>
@@ -607,15 +582,9 @@ T2 Wall</h2>
 </thead>
 <tbody>
 <tr>
-<td>Frame</td>
+<td>Wooden Floor</td>
 <td>2</td>
-<td>10</td>
-<td>16</td>
-</tr>
-<tr>
-<td>Planks</td>
-<td>0</td>
-<td>10</td>
+<td>15</td>
 <td>20</td>
 </tr>
 </tbody>
@@ -637,18 +606,11 @@ T2 Wall</h2>
 </thead>
 <tbody>
 <tr>
-<td>Frame</td>
+<td>Metal Floor</td>
 <td>2</td>
-<td>10</td>
-<td>16</td>
-<td>0</td>
-</tr>
-<tr>
-<td>Metal Plates</td>
-<td>0</td>
-<td>0</td>
+<td>5</td>
 <td>20</td>
-<td>3</td>
+<td>2</td>
 </tr>
 </tbody>
 </table>
@@ -664,7 +626,6 @@ T2 Wall</h2>
 <th>Wooden Logs</th>
 <th>Planks</th>
 <th>Nails</th>
-<th>Sheet Metal</th>
 <th>Pile of Concrete Bricks</th>
 <th>Mortar Mix</th>
 <th>Upgrade Tool</th>
@@ -672,24 +633,13 @@ T2 Wall</h2>
 </thead>
 <tbody>
 <tr>
-<td>Frame</td>
+<td>Concrete Floor</td>
 <td>2</td>
-<td>10</td>
-<td>16</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>Hatchet/Hammer</td>
-</tr>
-<tr>
-<td>Concrete Wall</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
+<td>5</td>
+<td>15</td>
 <td>2</td>
 <td>1</td>
-<td>Shovel</td>
+<td>Hatchet/Hammer</td>
 </tr>
 </tbody>
 </table>
@@ -772,13 +722,7 @@ T2 Wall</h2>
 <td>Frame</td>
 <td>2</td>
 <td>8</td>
-<td>16</td>
-</tr>
-<tr>
-<td>Planks</td>
-<td>0</td>
-<td>8</td>
-<td>20</td>
+<td>10</td>
 </tr>
 </tbody>
 </table>
@@ -801,22 +745,13 @@ T2 Wall</h2>
 </thead>
 <tbody>
 <tr>
-<td>Frame</td>
-<td>2</td>
-<td>8</td>
-<td>16</td>
-<td>0</td>
-<td>0</td>
-<td>Hatchet/Hammer</td>
-</tr>
-<tr>
 <td>Concerete Floor</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
+<td>2</td>
+<td>5</td>
+<td>20</td>
 <td>1</td>
 <td>1</td>
-<td>Shovel</td>
+<td>Hatchet/Hammer</td>
 </tr>
 </tbody>
 </table>
@@ -838,14 +773,14 @@ T2 Wall</h2>
 <tr>
 <td>Frame</td>
 <td>2</td>
-<td>2</td>
+<td>5</td>
 <td>16</td>
 </tr>
 <tr>
 <td>Door</td>
 <td>0</td>
 <td>10</td>
-<td>20</td>
+<td>16</td>
 </tr>
 </tbody>
 </table>
