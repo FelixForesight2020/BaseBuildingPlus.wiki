@@ -213,6 +213,46 @@ T2 Wall</h2>
 <table>
 <thead>
 <tr>
+<h2>T1 Window</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frame</td>
+<td>2</td>
+<td>5</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Vertical Planks</td>
+<td>0</td>
+<td>10</td>
+<td>20</td>
+</tr>
+<tr>
+<td>Shutter</td>
+<td>0</td>
+<td>5</td>
+<td>10</td>
+</tr>
+<td>Window Bars</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<table>
+<thead>
+<tr>
 <h2>T1 Half-Wall</h2>
 <table>
 <thead>
