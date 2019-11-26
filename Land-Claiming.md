@@ -1,0 +1,12 @@
+<h2> How it works and what you need to know</h2>
+<li>To claim a plot of land, you need to place a Base Flag (Currently use the BBP_Floor_Lamp as a placeholder model). Once placed, you can disable and enable building within a 30 meter radius via a switch on the Base Flag (Distance can be configured if you have access to serverDZ.cfg).</li>
+
+<li>You do not need a Base Flag to build. It's purpose is to stop any players from building on your plot of land. The Base Flag is not bound to your character or base. <h2>Make sure you secure it.</h2></li>
+
+<li>Base Flags can currently be destroyed with a sledgehammer or hacksaw. They cannot be moved once placed.
+You can add as many flags as you can afford/find if you want a larger base.</li>
+
+<li>Added admin No Build Zones. Just spawn a No Build Zone sign (model will be changing xD) to prevent any players building within a 60 meter radius of the sign (Distance can be configured if you have access to serverDZ.cfg).</li>
+<li>No Build Zone signs can currently be removed with a HayHook (until we add custom items).</li>
+
+<h1>AGAIN</h1> <h2>Plots are a heavy WIP, we just figured out how to do this yesterday, so we need your feedback on how to improve it.</h2>
