@@ -1,0 +1,169 @@
+<h1>Tier 2</h1>
+<h2>Wall</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frame</td>
+<td>1</td>
+<td>5</td>
+<td>16</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Metal Plates</td>
+<td>0</td>
+<td>0</td>
+<td>24</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+<h2>Half-Wall</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frame</td>
+<td>1</td>
+<td>3</td>
+<td>8</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Metal Plates</td>
+<td>0</td>
+<td>0</td>
+<td>16</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<h2>T2 Door</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frame</td>
+<td>1</td>
+<td>5</td>
+<td>16</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Metal Plates</td>
+<td>0</td>
+<td>0</td>
+<td>20</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Metal Door</td>
+<td>0</td>
+<td>0</td>
+<td>15</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<h2>Roof</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Metal Roof</td>
+<td>2</td>
+<td>5</td>
+<td>20</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<h2>Floor</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Metal Floor</td>
+<td>2</td>
+<td>5</td>
+<td>20</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<h2>Gate</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frame</td>
+<td>1</td>
+<td>5</td>
+<td>16</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Door Left</td>
+<td>0</td>
+<td>0</td>
+<td>15</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Door Right</td>
+<td>0</td>
+<td>0</td>
+<td>15</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
