@@ -1,7 +1,3 @@
-<hr>
-<table>
-<thead>
-<tr>
 <h1>Tier 1</h1>
 <h3>Wall</h3>
 <table>
