@@ -183,7 +183,7 @@
 <tbody>
 <tr>
 <td>Wooden Floor</td>
-<td>2</td>
+<td>1</td>
 <td>15</td>
 <td>20</td>
 </tr>
