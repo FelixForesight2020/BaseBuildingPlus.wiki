@@ -224,14 +224,14 @@
 <tr>
 <td>Right Door</td>
 <td>5</td>
-<td>1</td>
+<td>2</td>
 <td>1</td>
 <td>Shovel</td>
 </tr>
 <tr>
 <td>Left Door</td>
 <td>5</td>
-<td>1</td>
+<td>2</td>
 <td>1</td>
 <td>Shovel</td>
 </tr>
