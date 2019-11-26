@@ -4,6 +4,12 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Tier-1-Crafting-Recipes">Tier 1 Crafting Recipes</a></p>
 </li>
 <li>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Tier-2-Crafting-Recipes">Tier 2 Crafting Recipes</a></p>
+</li>
+<li>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Tier-2-Crafting-Recipes">Tier 3 Crafting Recipes</a></p>
+</li>
+<li>
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Recipes-Pictures">Recipes Pictures</a></p>
 </li>
 <li>
