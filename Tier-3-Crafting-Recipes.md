@@ -1,0 +1,239 @@
+<h1>Tier 3</h1>
+<h2>Wall</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+<th>Pile of Concrete Bricks</th>
+<th>Mortar Mix</th>
+<th>Upgrade Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frame</td>
+<td>1</td>
+<td>5</td>
+<td>16</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>Hammer/Hatchet</td>
+</tr>
+<tr>
+<td>Concrete Wall</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>4</td>
+<td>1</td>
+<td>Shovel</td>
+</tr>
+<tr>
+<td>Rebar</td>
+<td>0</td>
+<td>0</td>
+<td>20</td>
+<td>10</td>
+<td>0</td>
+<td>0</td>
+<td>Hammer/Hatchet</td>
+</tr>
+</tbody>
+</table>
+<h2>Half-Wall</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Pile of Concrete Bricks</th>
+<th>Mortar Mix</th>
+<th>Upgrade Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frame</td>
+<td>1</td>
+<td>3</td>
+<td>8</td>
+<td>0</td>
+<td>0</td>
+<td>Hammer/Hatchet</td>
+</tr>
+<tr>
+<td>Concrete Wall</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>Shovel</td>
+</tr>
+</tbody>
+</table>
+<h2>Door</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+<th>Pile of Concrete Bricks</th>
+<th>Mortar Mix</th>
+<th>Upgrade Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frame</td>
+<td>1</td>
+<td>5</td>
+<td>16</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>Hatchet/Hammer</td>
+</tr>
+<tr>
+<td>Concrete Wall</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>1</td>
+<td>Shovel</td>
+</tr>
+<tr>
+<td>Metal Door</td>
+<td>0</td>
+<td>0</td>
+<td>10</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>Hatchet/Hammer</td>
+</tr>
+</tbody>
+</table>
+<h2>Roof</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Pile of Concrete Bricks</th>
+<th>Mortar Mix</th>
+<th>Upgrade Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concrete Roof</td>
+<td>2</td>
+<td>5</td>
+<td>15</td>
+<td>2</td>
+<td>1</td>
+<td>Hatchet/Hammer</td>
+</tr>
+</tbody>
+</table>
+<h2>Floor</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Pile of Concrete Bricks</th>
+<th>Mortar Mix</th>
+<th>Upgrade Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concrete Floor</td>
+<td>2</td>
+<td>5</td>
+<td>15</td>
+<td>2</td>
+<td>1</td>
+<td>Hatchet/Hammer</td>
+</tr>
+</tbody>
+</table>
+<h2>Floor Hatch</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Pile of Concrete Bricks</th>
+<th>Mortar Mix</th>
+<th>Upgrade Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concerete Floor</td>
+<td>2</td>
+<td>5</td>
+<td>20</td>
+<td>1</td>
+<td>1</td>
+<td>Hatchet/Hammer</td>
+</tr>
+</tbody>
+</table>
+<h2>Gate</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Sheet Metal</th>
+<th>Pile of Concrete Bricks</th>
+<th>Mortar Mix</th>
+<th>Upgrade Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frame</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>Shovel</td>
+</tr>
+<tr>
+<td>Right Door</td>
+<td>5</td>
+<td>1</td>
+<td>1</td>
+<td>Shovel</td>
+</tr>
+<tr>
+<td>Left Door</td>
+<td>5</td>
+<td>1</td>
+<td>1</td>
+<td>Shovel</td>
+</tr>
+</tbody>
+</table>
