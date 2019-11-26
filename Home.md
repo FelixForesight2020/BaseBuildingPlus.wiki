@@ -24,6 +24,7 @@
 <li>
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Cement-Mixer-Locations-with-Pictures">Cement Mixer Locations</a></p>
 </li>
+<li> <a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Land-Claiming">Land Claiming</a></p>
 </ul>
 
  
