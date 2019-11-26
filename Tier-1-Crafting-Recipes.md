@@ -2,7 +2,7 @@
 <table>
 <thead>
 <tr>
-<h2>Tier 1</h2>
+<h1>Tier 1</h1>
 <h3>Wall</h3>
 <table>
 <thead>
