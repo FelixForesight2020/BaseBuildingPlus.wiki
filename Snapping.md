@@ -1,5 +1,5 @@
 # Snapping Tutorial
-### 1. Walk up to the object you want to snap to, and make sure the objects icon name pops up.
+### 1. Most important step: Walk up to the object you want to snap to, and make sure the objects icon name pops up.
 ![481b046a867e1fc2913ec2168819fcb8](https://user-images.githubusercontent.com/48401165/69002372-ce357700-08b3-11ea-84a1-eba26bddaab6.png)
 ### 2. With the objects icon still up, Press B WHILE you have one of the BBPKits in your hand, then select the SnappingOn/Select button.
 ### 3. Step away from the object, press the ESC key or Exit button to close the wheel.
