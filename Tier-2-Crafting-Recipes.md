@@ -1,4 +1,6 @@
 <h1>Tier 2</h1>
+<p>Frames are bolded since you have to build those first. 
+You DO NOT need the exact amount of materials to build. You can put as many materials as the slot can hold, build then take out w/e is left.  </p>
 <h2>Wall</h2>
 <table>
 <thead>
@@ -12,7 +14,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Frame</td>
+<th>Frame</th>
 <td>1</td>
 <td>5</td>
 <td>16</td>
@@ -40,7 +42,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Frame</td>
+<th>Frame</th>
 <td>1</td>
 <td>3</td>
 <td>8</td>
@@ -68,7 +70,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Frame</td>
+<th>Frame</th>
 <td>1</td>
 <td>5</td>
 <td>16</td>
@@ -145,7 +147,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Frame</td>
+<th>Frame</th>
 <td>1</td>
 <td>5</td>
 <td>16</td>
