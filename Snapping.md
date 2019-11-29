@@ -7,6 +7,9 @@
 ### 5. Use the mouse wheel to rotate the object into place.
 ### 6. Place the object.
 
+### WHAT IS LOCK SNAPPING?
+* Basically, having lock snapping toggled ON, will place the object in the correct snapping orientation, no need to use the mouse wheel, for you lazy people! Turn the button back off if you wish to rotate the hologram.
+
 ## If these steps are not clear, watch this video for a visual.
 ### [Youtube Link](https://youtu.be/F3FOUWMT03Y?t=49)
 
