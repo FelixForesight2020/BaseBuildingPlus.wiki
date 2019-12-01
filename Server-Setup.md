@@ -4,3 +4,7 @@ Here you can edit the base/admin flags radius, disable and enable both floating 
 * "g_BBPAdminLandClaimRadius": - radius, meters, in which an admin flag restricts building **(VALUES CAN BE BETWEEN 0 - 1000)**
 * "g_BBPFloatingPlacement": - allows the placement of BBP objects to be placed directly into the air **(0 = OFF 1 = ON)**
 * "g_BBPAdvanceRotation": - this allows the rotation of BBP objects on the xyz axis **(0 = OFF 1 = ON)**
+
+more steps will follow soon...
+
+join the discord if you need any assistance on setting up the mod. [LINK](https://discord.gg/GFeTV7H)
