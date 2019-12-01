@@ -13,6 +13,11 @@
 ## If these steps are not clear, watch this video for a visual. Video is outdated will make a new one soon.
 ### [Youtube Link](https://youtu.be/F3FOUWMT03Y?t=49)
 
+### Advance rotation
+* Three buttons on the left side of the snapping wheel allow you to rotate the objects in roll, pitch and yaw.
+* Roll is the dayz default rotation.
+* **IF THE BUTTONS DO NOT WORK FOR YOU THE SERVER YOU ARE PLAYING ON HAS DISABLED ADVANCE ROTATION**
+
 ### Quick tips
 * All custom key bindings from BBP are toggleable in the key bindings menu.
 * Red side of the hologram is the inside, able to build, dismantle from this side.
