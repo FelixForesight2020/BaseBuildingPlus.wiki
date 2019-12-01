@@ -16,7 +16,8 @@
 </tr>
 </tbody>
 </table>
-<p>WorkBench is used to craft all of the BBP kits press K, key by default, with the BBP blueprint attached to the workbench to open the overly simple UI. Remember,the "RED" highlighted part of the hologram while placing, is the inside of the wall, gate, door.</p>
+<p>WorkBench is used to craft all of the BBP kits press K, key by default, with the BBP blueprint attached to the workbench to open the overly simple UI.</p>
+<h2>Remember,the "RED" highlighted part of the hologram while placing, is the inside of the wall, gate, door.</h2>
 <hr>
 <table>
 <thead>
