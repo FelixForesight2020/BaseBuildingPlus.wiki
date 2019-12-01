@@ -172,7 +172,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>Concrete Floor</td>
 <td>2</td>
 <td>5</td>
-<td>15</td>
+<td>16</td>
 <td>2</td>
 <td>1</td>
 <td>Hatchet/Hammer</td>
