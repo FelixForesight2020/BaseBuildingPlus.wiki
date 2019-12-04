@@ -1,5 +1,7 @@
 # BBP Config
 
+** Update your types.xml file by including the items from [here](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/Config/types.xml/BBP_types.xml)
+
 **Start the server once with the mod loaded to let the config file generate. Then locate your servers profile folder, inside you will find BBP_settings.json**
 
 **Here you can edit the base/admin flags radius, disable and enable both floating placement and advance rotation.**
