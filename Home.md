@@ -16,7 +16,7 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Legacy-Recipes-Pictures">Legacy Recipes Pictures</a></p>
 </li>
 <li>
-<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Setup">Server Setup</a></p>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs">Server Configs</a></p>
 </li>
 <li>
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Snapping">Snapping</a></p>
