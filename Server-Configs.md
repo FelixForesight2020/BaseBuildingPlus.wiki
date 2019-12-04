@@ -8,7 +8,7 @@
 more steps will follow soon...
 
 **If you would like raiding on your server, WE HIGHLY recommend you use the [TimeDestruction mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1751210247)**. **This mod allows you to change what tools and how long each buildable object takes to raid. A basic config is provided in the basebuildingplus_test config folder.**
-* **First install the mod on your server and client, then grab the file Config_TimeDestruction.json provided in @basebuildingplus_test -> config. Take the .json file and drop it into your servers profile folder.**
+* **First install the mod on your server and client, then grab the file Config_TimeDestruction.json provided [here](https://github.com/FelixForesight2020/BaseBuildingPlus/tree/master/Config/time_destruction). Take this .json file and drop it into your servers profile folder.**
 
 
 join the discord if you need any assistance on setting up the mod. [LINK](https://discord.gg/GFeTV7H)
