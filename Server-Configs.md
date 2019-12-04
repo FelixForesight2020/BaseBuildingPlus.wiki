@@ -11,8 +11,13 @@ more steps will follow soon...
 
 # Raiding Config
 
-**If you would like raiding on your server, WE HIGHLY recommend you use the [TimeDestruction mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1751210247)**. **This mod allows you to change what tools and how long each buildable object takes to raid. A basic config is provided in the basebuildingplus_test config folder.**
-* **First install the mod on your server and client, then grab the file Config_TimeDestruction.json provided [here](https://github.com/FelixForesight2020/BaseBuildingPlus/tree/master/Config/time_destruction). Take this .json file and drop it into your servers profile folder.**
+### TimeDestruction
+**If you would like raiding on your server, WE HIGHLY recommend you use the [TimeDestruction mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1751210247)**. **This mod allows you to set what tools can raid and how long these tools take to break into BBP objects. A basic config is provided [here](https://github.com/FelixForesight2020/BaseBuildingPlus/tree/master/Config/time_destruction).**
+* **First install the [TimeDestruction mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1751210247) on your server and client, then grab the file Config_TimeDestruction.json provided [here](https://github.com/FelixForesight2020/BaseBuildingPlus/tree/master/Config/time_destruction). Take this .json file and drop it into your servers profile folder. Yes that simple!**
+
+### Breachingcharge
+** If you would like to use breaching_charge_mod download [this mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1920610398) with the REQUIRED ITEMS **
+
 
 
 
