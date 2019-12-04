@@ -23,7 +23,10 @@ more steps will follow soon...
 **If you would like to use breaching_charge_mod download [this mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1920610398) with the REQUIRED ITEMS**
 
 ## DisableBaseDestruction
-**BaseBuildingPlus is fully compatible with [the disablebasedestruction mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1571965849&searchtext=disablebasedestruction)**
+**Fully compatible with [the disablebasedestruction mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1571965849&searchtext=disablebasedestruction)**
+
+## RaidSchedule
+**Fully compatible with [RaidSchedule](https://steamcommunity.com/sharedfiles/filedetails/?id=1911521285&searchtext=raid)**
 
 
 ### Join the discord if you need any assistance in setting up the mod. [LINK](https://discord.gg/GFeTV7H)
