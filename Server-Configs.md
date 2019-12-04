@@ -20,13 +20,13 @@ more steps will follow soon...
 * **First install the [TimeDestruction mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1751210247) on your server and client, then grab the file Config_TimeDestruction.json provided [here](https://github.com/FelixForesight2020/BaseBuildingPlus/tree/master/Config/time_destruction). Take this .json file and drop it into your servers profile folder. Yes that simple!**
 
 ## CodeLock
-**Fully compatible with the amazing [codelock mod](https://steamcommunity.com/workshop/filedetails/?id=1646187754)**
+**Fully compatible with [Codelock](https://steamcommunity.com/workshop/filedetails/?id=1646187754)**
 
 ## Breachingcharge
-**If you would like to use breaching_charge_mod download [this mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1920610398) with the REQUIRED ITEMS**
+**If you would like to use breachingcharge download [this](https://steamcommunity.com/sharedfiles/filedetails/?id=1920610398) with the REQUIRED ITEMS**
 
 ## DisableBaseDestruction
-**Fully compatible with [the disablebasedestruction mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1571965849&searchtext=disablebasedestruction)**
+**Fully compatible with [DisableBaseDestruction](https://steamcommunity.com/sharedfiles/filedetails/?id=1571965849&searchtext=disablebasedestruction)**
 
 ## RaidSchedule
 **Fully compatible with [RaidSchedule](https://steamcommunity.com/sharedfiles/filedetails/?id=1911521285&searchtext=raid)**
