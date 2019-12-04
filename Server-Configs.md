@@ -1,6 +1,7 @@
 # BBP Config
 
 **Start the server once with the mod loaded to let the config file generate. Then locate your servers profile folder, inside you will find BBP_settings.json**
+
 **Here you can edit the base/admin flags radius, disable and enable both floating placement and advance rotation.**
 * "g_BBPLandClaimRadius": - radius, meters, in which a plot flag restricts building **(VALUES CAN BE BETWEEN 0 - 1000)**
 * "g_BBPAdminLandClaimRadius": - radius, meters, in which an admin flag restricts building **(VALUES CAN BE BETWEEN 0 - 1000)**
