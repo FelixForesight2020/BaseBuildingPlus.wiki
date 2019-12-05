@@ -13,9 +13,6 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Tier-3-Crafting-Recipes">Tier 3 Crafting Recipes</a></p>
 </li>
 <li>
-<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Legacy-Recipes-Pictures">Legacy Recipes Pictures</a></p>
-</li>
-<li>
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs">Server Configs</a></p>
 </li>
 <li>
