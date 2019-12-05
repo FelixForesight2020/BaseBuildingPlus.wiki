@@ -24,7 +24,7 @@
 <tr>
 <h2>
 BBP Kits</h2>
-<p>To craft any of the BBP kits, have the correct amount of materials in the workbench :</p>
+<p>To craft any of the BBP kits, have the following materials :</p>
 <hr>
 <table>
 <thead>
