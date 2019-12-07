@@ -11,7 +11,7 @@
 * **Basically, having lock snapping toggled ON, will place the object in the correct snapping orientation, no need to use the mouse wheel, for you lazy people! Turn the button back off if you wish to rotate the hologram.**
 
 ## If these steps are not clear, watch this video for a visual. Video is outdated will make a new one soon.
-### [Youtube Link](https://youtu.be/F3FOUWMT03Y?t=49)
+### [Youtube Link](https://youtu.be/XlRC2xXtvPs)
 
 ### Advance rotation
 * Three buttons on the left side of the snapping wheel allow you to rotate the objects in roll, pitch and yaw.
