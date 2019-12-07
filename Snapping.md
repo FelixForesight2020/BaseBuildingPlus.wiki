@@ -10,7 +10,7 @@
 ### WHAT IS LOCK SNAPPING?
 * **Basically, having lock snapping toggled ON, will place the object in the correct snapping orientation, no need to use the mouse wheel, for you lazy people! Turn the button back off if you wish to rotate the hologram.**
 
-## If these steps are not clear, watch this video for a visual. Video is outdated will make a new one soon.
+# If these steps are not clear, watch the video.
 ### [Youtube Link](https://youtu.be/XlRC2xXtvPs)
 
 ### Advance rotation
