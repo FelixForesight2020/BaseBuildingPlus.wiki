@@ -1,6 +1,25 @@
 <h1>Tier 3</h1>
 <p>Frames are bolded since you have to build those first. 
 You DO NOT need the exact amount of materials to build. You can put as many materials as the slot can hold, build then take out w/e is left.  </p>
+<h2>Foundations</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Concrete Brick Pile</th>
+<th>Mortar Mix</th>
+<th>Upgrade Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concrete Foundation</td>
+<td>5</td>
+<td>4</td>
+<td>Shovel</td>
+</tr>
+</tbody>
+</table>
 <h2>Wall</h2>
 <table>
 <thead>
@@ -10,7 +29,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <th>Planks</th>
 <th>Nails</th>
 <th>Sheet Metal</th>
-<th>Pile of Concrete Bricks</th>
+<th>Concrete Brick Pile</th>
 <th>Mortar Mix</th>
 <th>Upgrade Tool</th>
 </tr>
@@ -56,7 +75,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <th>Wooden Logs</th>
 <th>Planks</th>
 <th>Nails</th>
-<th>Pile of Concrete Bricks</th>
+<th>Concrete Brick Pile</th>
 <th>Mortar Mix</th>
 <th>Upgrade Tool</th>
 </tr>
@@ -91,7 +110,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <th>Planks</th>
 <th>Nails</th>
 <th>Sheet Metal</th>
-<th>Pile of Concrete Bricks</th>
+<th>Concrete Brick Pile</th>
 <th>Mortar Mix</th>
 <th>Upgrade Tool</th>
 </tr>
@@ -137,7 +156,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <th>Wooden Logs</th>
 <th>Planks</th>
 <th>Nails</th>
-<th>Pile of Concrete Bricks</th>
+<th>Concrete Brick Pile</th>
 <th>Mortar Mix</th>
 <th>Upgrade Tool</th>
 </tr>
@@ -162,7 +181,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <th>Wooden Logs</th>
 <th>Planks</th>
 <th>Nails</th>
-<th>Pile of Concrete Bricks</th>
+<th>Concrete Brick Pile</th>
 <th>Mortar Mix</th>
 <th>Upgrade Tool</th>
 </tr>
@@ -187,14 +206,14 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <th>Wooden Logs</th>
 <th>Planks</th>
 <th>Nails</th>
-<th>Pile of Concrete Bricks</th>
+<th>Concrete Brick Pile</th>
 <th>Mortar Mix</th>
 <th>Upgrade Tool</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Concerete Floor</td>
+<td>Concrete Floor</td>
 <td>2</td>
 <td>5</td>
 <td>20</td>
@@ -210,7 +229,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <tr>
 <th>Type</th>
 <th>Sheet Metal</th>
-<th>Pile of Concrete Bricks</th>
+<th>Concrete Brick Pile</th>
 <th>Mortar Mix</th>
 <th>Upgrade Tool</th>
 </tr>
