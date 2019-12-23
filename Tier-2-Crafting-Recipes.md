@@ -12,7 +12,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 </thead>
 <tbody>
 <tr>
-<td>Stone Foundations</td>
+<td>Stone Foundation</td>
 <td>8</td>
 <td>2</td>
 </tr>
