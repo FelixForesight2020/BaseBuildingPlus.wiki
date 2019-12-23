@@ -6,8 +6,9 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <thead>
 <tr>
 <th>Type</th>
-<th>Large Stone</th>
+<th>Large Stones</th>
 <th>Mortar Mix</th>
+<th>Upgrade Tool</th>
 </tr>
 </thead>
 <tbody>
@@ -15,6 +16,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>Stone Foundation</td>
 <td>8</td>
 <td>2</td>
+<td>Shovel</td>
 </tr>
 </tbody>
 </table>
