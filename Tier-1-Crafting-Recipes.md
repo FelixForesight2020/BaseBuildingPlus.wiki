@@ -1,6 +1,26 @@
 <h1>Tier 1</h1>
 <p>Frames are bolded since you have to build those first. 
 You DO NOT need the exact amount of materials to build. You can put as many materials as the slot can hold, build then take out w/e is left.  </p>
+<h3>Foundations</h3>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wooden Foundation</td>
+<td>1</td>
+<td>6</td>
+<td>20</td>
+</tr>
+</tbody>
+</table>
+<hr>
 <h3>Wall</h3>
 <table>
 <thead>
