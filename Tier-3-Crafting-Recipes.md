@@ -101,6 +101,63 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 </tr>
 </tbody>
 </table>
+<h2>Window</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+<th>Concrete Brick Pile</th>
+<th>Mortar Mix</th>
+<th>Upgrade Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Frame</th>
+<td>0</td>
+<td>5</td>
+<td>16</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>Hammer/Hatchet</td>
+</tr>
+<tr>
+<td>Concrete Wall</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>1</td>
+<td>Shovel</td>
+</tr>
+<tr>
+<td>Shutter</td>
+<td>0</td>
+<td>0</td>
+<td>20</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>Hatchet/Hammer</td>
+</tr>
+<tr>
+<td>Window Bars</td>
+<td>0</td>
+<td>0</td>
+<td>20</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+<td>Hatchet/Hammer</td>
+</tr>
+</tbody>
+</table>
 <h2>Door</h2>
 <table>
 <thead>
