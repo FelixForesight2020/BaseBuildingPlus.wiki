@@ -1,6 +1,6 @@
 # BBP Config
 
-### Update your types.xml file by including the items from [here](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/Config/types.xml/BBP_types.xml)
+### Update your types.xml file by including the items from the example file included in the mod.
 
 **Start the server once with the mod loaded to let the config file generate. Then locate your servers profile folder, inside you will find BBP_settings.json**
 
