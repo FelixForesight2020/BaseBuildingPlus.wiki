@@ -173,6 +173,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 </tr>
 </tbody>
 </table>
+<hr>
 <h3>Roof</h3>
 <table>
 <thead>
@@ -192,6 +193,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 </tr>
 </tbody>
 </table>
+<hr>
 <h3>Floor</h3>
 <table>
 <thead>
@@ -211,6 +213,39 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 </tr>
 </tbody>
 </table>
+<hr>
+<h3>Floor Hatch</h3>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Frame</th>
+<td>1</td>
+<td>8</td>
+<td>10</td>
+</tr>
+<tr>
+<th>Wooden Stair</th>
+<td>2</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<th>Wooden Hatch</th>
+<td>0</td>
+<td>5</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<hr>
 <h3>Stairs</h3>
 <table>
 <thead>
@@ -267,26 +302,6 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>2</td>
 <td>15</td>
 <td>15</td>
-</tr>
-</tbody>
-</table>
-<hr>
-<h3>Floor Hatch</h3>
-<table>
-<thead>
-<tr>
-<th>Type</th>
-<th>Wooden Logs</th>
-<th>Planks</th>
-<th>Nails</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>Frame</th>
-<td>1</td>
-<td>8</td>
-<td>10</td>
 </tr>
 </tbody>
 </table>
