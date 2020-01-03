@@ -57,6 +57,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 </tr>
 </tbody>
 </table>
+<hr>
 <h3>Half-Wall</h3>
 <table>
 <thead>
@@ -232,13 +233,13 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>10</td>
 </tr>
 <tr>
-<th>Wooden Stair</th>
+<td>Wooden Stair</td>
 <td>2</td>
 <td>10</td>
 <td>10</td>
 </tr>
 <tr>
-<th>Wooden Hatch</th>
+<td>Wooden Hatch</td>
 <td>0</td>
 <td>5</td>
 <td>10</td>
