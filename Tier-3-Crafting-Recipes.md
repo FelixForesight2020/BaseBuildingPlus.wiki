@@ -197,7 +197,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>Metal Door</td>
 <td>0</td>
 <td>0</td>
-<td>10</td>
+<td>20</td>
 <td>5</td>
 <td>0</td>
 <td>0</td>
