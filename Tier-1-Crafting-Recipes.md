@@ -118,7 +118,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <tr>
 <td>Vertical Planks</td>
 <td>0</td>
-<td>10</td>
+<td>8</td>
 <td>20</td>
 </tr>
 <tr>
