@@ -118,7 +118,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <tbody>
 <tr>
 <th>Frame</th>
-<td>0</td>
+<td>1</td>
 <td>5</td>
 <td>16</td>
 <td>0</td>
