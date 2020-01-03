@@ -77,7 +77,42 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 </tr>
 </tbody>
 </table>
-<h2>T2 Door</h2>
+<h2>Window</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Frame</th>
+<td>1</td>
+<td>5</td>
+<td>16</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Metal Panels</td>
+<td>0</td>
+<td>0</td>
+<td>20</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Metal Shutter</td>
+<td>0</td>
+<td>0</td>
+<td>16</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<h2>Door</h2>
 <table>
 <thead>
 <tr>
@@ -107,8 +142,8 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>Metal Door</td>
 <td>0</td>
 <td>0</td>
-<td>15</td>
-<td>3</td>
+<td>16</td>
+<td>2</td>
 </tr>
 </tbody>
 </table>
