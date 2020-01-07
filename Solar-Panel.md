@@ -1,18 +1,20 @@
-How to use the Solar Panel :
+![BBP Solar Panel](https://cdn.discordapp.com/attachments/635657697424834572/650955312618274817/20191202022457_1.jpg)
 
-Step 1. 
+How to use the Solar Panel:
+
+### Step 1. 
 Firstly, find a solar panel kit.
-Step 2.
+### Step 2.
 Place the Solar Panel in direct sunlight. It will not switch on if it's covered.
-Step 3.
+### Step 3.
 Attach wire to a Truck battery, and attach that to the Solar Panel. 
-Step 4.
+### Step 4.
 Attach a Cable Reel or 4plug Socket to the Solar Panel.
-Step 5.
+### Step 5.
 With the cable attached walk to your desired location and connect it to an electrical device of your choosing.
-Step 6.
-Turn on both the electrical device of your choosing, and the Solar Panel. 
-
+### Step 6.
+Turn on both the electrical device of your choosing, and the Solar Panel.
+ 
 Enjoy the power. 
 
 
