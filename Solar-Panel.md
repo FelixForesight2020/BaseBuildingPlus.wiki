@@ -21,6 +21,6 @@ Enjoy the power.
 
 **TIP:** You can connect multiple 4plug Sockets together for more devices and extended reach. 
 
-**TIP:** The truck battery will act as a catalyst to allow the Solar Panel to produce power while the sun is down. 
+**TIP:** The Truck Battery will act as a catalyst to allow the Solar Panel to produce power while the sun is down. 
 
 **TIP:** You can turn off the Solar Panel to cut the power to all the electronics at once. 
