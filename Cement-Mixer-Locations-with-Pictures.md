@@ -1,5 +1,6 @@
 # _`DO NOT GO OFF IN-GAME MAP COORDS`_ 
 
+Cement Mixers are static objects on the map and cannot be moved or crafted. To create Concrete Brick Piles connect a working power source, attach 2 bags of Concrete Mix. Then you can switch on the mixer. It will start spinning and after a few minutes you will have bricks.
 
 ## Electro's Location
 **`x=10054.915039 y=1824.814575`**
