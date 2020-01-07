@@ -7,7 +7,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <thead>
 <tr>
 <th>Type</th>
-<th>Wooden Logs</th>
+<th>Logs</th>
 <th>Planks</th>
 <th>Nails</th>
 <th>Sheet Metal</th>
