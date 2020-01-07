@@ -1,6 +1,6 @@
 <h1>Tier 1</h1>
 <p>Frames are bolded since you have to build those first. 
-You DO NOT need the exact amount of materials to build. You can put as many materials as the slot can hold, build then take out w/e is left.  </p>
+You DO NOT need the exact amount of materials to build. You can put as many materials as the slot can hold, build then take out whatever is left.  </p>
 <h3>Foundations</h3>
 <table>
 <thead>
