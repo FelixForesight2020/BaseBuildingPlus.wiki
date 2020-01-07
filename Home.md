@@ -13,15 +13,23 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Tier-3-Crafting-Recipes">Tier 3 Crafting Recipes</a></p>
 </li>
 <li>
-<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs">Server Configs</a></p>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Pillars">Pillars</a></p>
 </li>
 <li>
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Snapping">Snapping</a></p>
 </li>
+<li> 
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Land-Claiming">Land Claiming</a></p>
+</li>
 <li>
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Cement-Mixer-Locations-with-Pictures">Cement Mixer Locations</a></p>
 </li>
-<li> <a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Land-Claiming">Land Claiming</a></p>
+<li>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Solar-Panel">Solar Panel</a></p>
+</li>
+<li>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs">Server Configs</a></p>
+</li>
 </ul>
 
  
