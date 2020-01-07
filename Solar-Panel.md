@@ -16,7 +16,7 @@ With the cable attached walk to your desired location and connect it to an elect
 Turn on both the electrical device of your choosing, and the Solar Panel.
  
 
-Enjoy the power. 
+Enjoy the silent power. 
 
 
 **TIP:** You can connect multiple 4plug Sockets together for more devices and extended reach. 
