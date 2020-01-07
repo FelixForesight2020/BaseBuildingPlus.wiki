@@ -28,7 +28,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>Shovel</td>
 </tr>
 <tr>
-<td>Log Half Pillar (T1)</td>
+<td>(T1) Log Half Pillar</td>
 <td>1</td>
 <td>0</td>
 <td>8</td>
@@ -38,7 +38,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>Hatchet/Hammer</td>
 </tr>
 <tr>
-<td>Log Pillar (T1)</td>
+<td>(T1) Log Pillar</td>
 <td>2</td>
 <td>0</td>
 <td>16</td>
@@ -48,7 +48,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>Hatchet/Hammer</td>
 </tr>
 <tr>
-<td>Metal Half Pillar (T2)</td>
+<td>(T2) Metal Half Pillar</td>
 <td>0</td>
 <td>0</td>
 <td>8</td>
@@ -58,7 +58,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>Hatchet/Hammer</td>
 </tr>
 <tr>
-<td>Metal Pillar (T2)</td>
+<td>(T2) Metal Pillar</td>
 <td>0</td>
 <td>0</td>
 <td>16</td>
@@ -68,7 +68,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>Hatchet/Hammer</td>
 </tr>
 <tr>
-<td>Concrete Half Pillar (T3)</td>
+<td>(T3) Concrete Half Pillar</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -78,7 +78,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>Shovel</td>
 </tr>
 <tr>
-<td>Concrete Pillar (T3)</td>
+<td>(T3) Concrete Pillar</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
