@@ -2,6 +2,9 @@
 
 Cement Mixers are static objects on the map and cannot be moved or crafted. To create Concrete Brick Piles connect a working power source and attach 2 bags of Concrete Mix. Then you can switch on the mixer. It will start spinning and after a few minutes you will have bricks.
 
+Below are the default Cement Mixer locations: 
+**NOTE:** Servers are able to add or change locations.
+
 ## Electro's Location
 **`x=10054.915039 y=1824.814575`**
 ![](https://github.com/FelixForesight2020/BaseBuildingPlus/blob/master/BBP%20Images/20191022202021_1.jpg)
