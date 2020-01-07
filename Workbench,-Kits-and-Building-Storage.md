@@ -79,4 +79,4 @@ BBP Kits</h2>
 </tr>
 </tbody>
 </table>
-<p>Holds 4 stacks of logs, 13 stacks of planks, and x stack of nails</p>
+<p>Holds 3 stacks of logs, 13 stacks of planks, and 13 stack of nails, plus some slots for cooking supplies.</p>
