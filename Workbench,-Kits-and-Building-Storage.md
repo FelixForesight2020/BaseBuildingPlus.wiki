@@ -60,7 +60,8 @@ BBP Kits</h2>
 </tr>
 </tbody>
 </table>
-<p>Using the workbench UI, click the kit you want and it will spawn the kit on top of the workbench if the correct amount of materials are present. Make sure the blueprint is attached to open the workbench UI.</p>
+<p>Using the workbench UI, click the kit you want and it will spawn the kit on top of the workbench if the correct amount of materials are present. Make sure the blueprint is attached to open the workbench UI.
+Press the key to open the UI, K is default, to cycle through the 3 UI pages. </p>
 <h2>Building Storage
 </h2>
 <table>
