@@ -31,7 +31,7 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs">Server Configs</a></p>
 </li>
 <li>
-<p><a href=https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Community-Tutorials">Coummunity Tutorials</a></p>
+<p><a href=https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Community-Tutorials>Coummunity Tutorials</a></p>
 </li>
 </ul>
 
