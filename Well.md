@@ -1,6 +1,6 @@
 ![BBP Well](https://cdn.discordapp.com/attachments/635657697424834572/666566933658992651/20200114081617_1.jpg)
 <p>To craft a well, you first need to find a Well Bucket, a Rope and a Shovel. 
-Combine the Rope and Well Bucket to create a Well Kit. Use the kit to place the well in a location of your choice. You can then use the Shovel to begin building. </p>
+Make sure the Well Bucket inventory is empty and combine with the Rope to create a Well Kit. Use the kit to place the well in a location of your choice. You can then use the Shovel to begin building. </p>
 
 <h2>Well</h2>
 <table>
