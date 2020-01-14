@@ -28,6 +28,9 @@
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Solar-Panel">Solar Panel</a></p>
 </li>
 <li>
+<p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Well">Well</a></p>
+</li>
+<li>
 <p><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs">Server Configs</a></p>
 </li>
 <li>
