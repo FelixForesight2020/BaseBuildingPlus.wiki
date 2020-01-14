@@ -1,5 +1,5 @@
 <h1>Well</h1>
-<p>To craft a well, you first need to find a _Well Bucket_, a Rope and a Shovel. 
+<p>To craft a well, you first need to find a Well Bucket, a Rope and a Shovel. 
 Combine the Rope and Well Bucket to create a Well Kit. Then place the kit in a location of your choice. You can then use the Shovel to begin building. </p>
 
 <h2>Well</h2>
