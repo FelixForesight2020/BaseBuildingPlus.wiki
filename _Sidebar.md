@@ -28,6 +28,7 @@
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Land-Claiming">Land Claiming</a></li>
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Cement-Mixer-Locations-with-Pictures">Cement Mixers</a></li>
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Solar-Panel">Solar Panel</a></li>
+<li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Well">Well</a></li>
 </ul>
 
 <h2>
