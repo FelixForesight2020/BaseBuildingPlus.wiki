@@ -188,8 +188,8 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <tbody>
 <tr>
 <td>Wooden Roof</td>
-<td>2</td>
-<td>15</td>
+<td>1</td>
+<td>10</td>
 <td>20</td>
 </tr>
 </tbody>
@@ -209,7 +209,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <tr>
 <td>Wooden Floor</td>
 <td>1</td>
-<td>15</td>
+<td>10</td>
 <td>20</td>
 </tr>
 </tbody>
