@@ -195,6 +195,38 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 </tbody>
 </table>
 <hr>
+<h3>Roof Hatch</h3>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Frame</th>
+<td>1</td>
+<td>8</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Wooden Stair</td>
+<td>2</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Wooden Hatch</td>
+<td>0</td>
+<td>5</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<hr>
 <h3>Floor</h3>
 <table>
 <thead>
