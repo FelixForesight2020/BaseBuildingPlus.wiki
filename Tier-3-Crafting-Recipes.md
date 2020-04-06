@@ -230,6 +230,53 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 </tr>
 </tbody>
 </table>
+<h2>Roof Hatch</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+<th>Concrete Brick Pile</th>
+<th>Mortar Mix</th>
+<th>Upgrade Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concrete Floor</td>
+<td>2</td>
+<td>5</td>
+<td>20</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>Hatchet/Hammer</td>
+</tr>
+<tr>
+<td>Concrete Stair</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>5</td>
+<td>2</td>
+<td>Shovel</td>
+</tr>
+<tr>
+<td>Metal Hatch</td>
+<td>0</td>
+<td>0</td>
+<td>20</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>Hatchet/Hammer</td>
+</tr>
+</tbody>
+</table>
 <h2>Floor</h2>
 <table>
 <thead>
