@@ -168,6 +168,41 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 </tr>
 </tbody>
 </table>
+<h2>Roof Hatch</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Metal Roof</td>
+<td>1</td>
+<td>0</td>
+<td>10</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Metal Stair</td>
+<td>0</td>
+<td>0</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Metal Hatch</td>
+<td>0</td>
+<td>0</td>
+<td>10</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
 <h2>Floor</h2>
 <table>
 <thead>
@@ -186,6 +221,41 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>5</td>
 <td>20</td>
 <td>2</td>
+</tr>
+</tbody>
+</table>
+<h2>Stair</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Wooden Logs</th>
+<th>Planks</th>
+<th>Nails</th>
+<th>Sheet Metal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Metal Stair</td>
+<td>0</td>
+<td>0</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Railing Left</td>
+<td>0</td>
+<td>0</td>
+<td>8</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Railing Right</td>
+<td>0</td>
+<td>0</td>
+<td>8</td>
+<td>1</td>
 </tr>
 </tbody>
 </table>
