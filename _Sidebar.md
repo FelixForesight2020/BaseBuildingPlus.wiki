@@ -30,6 +30,7 @@
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Cement-Mixer-Locations-with-Pictures">Cement Mixers</a></li>
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Solar-Panel">Solar Panel</a></li>
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Well">Well</a></li>
+<li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Wheelbarrow">Wheelbarrow</a></li>
 </ul>
 
 <h2>
