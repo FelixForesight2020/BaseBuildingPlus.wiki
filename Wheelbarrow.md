@@ -8,8 +8,3 @@ Firstly, find a Wheelbarrow.
 Place your materials inside.
 ### Step 3.
 Take to hands and away you go! 
- 
-
-
-
-Enjoy the dodgy animation. 
