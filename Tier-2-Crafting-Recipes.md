@@ -224,7 +224,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 </tr>
 </tbody>
 </table>
-<h2>Stair</h2>
+<h2>Stairs</h2>
 <table>
 <thead>
 <tr>
