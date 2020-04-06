@@ -18,5 +18,3 @@ You can add as many flags as you can afford/find if you want a larger base.</li>
 
 <li>Added admin No Build Zones. Just spawn a No-Build Zone sign to prevent any players from building within a 90-meter radius of the sign (Distance can be configured in BBP_Settings.json).</li>
 <li>This is great to have in military zones where you don't want bases being built or trader zones as another example.</li>
-
-<h1>AGAIN</h1> <h2>Plots are a heavy WIP, we just figured out how to do this yesterday, so we need your feedback on how to improve it.</h2>
