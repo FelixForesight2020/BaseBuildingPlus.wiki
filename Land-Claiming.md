@@ -13,8 +13,10 @@ You can add as many flags as you can afford/find if you want a larger base.</li>
 
 
 <h2> Admin Flag</h2>
+
 ![BBP Admin Land Claim](https://cdn.discordapp.com/attachments/635657697424834572/648257648273260557/20191124194942_1.jpg)
-<li>Added admin No Build Zones. Just spawn a No-Build Zone sign (the model will be changing xD) to prevent any players from building within a 60-meter radius of the sign (Distance can be configured in BBP_Settings.json).</li>
+
+<li>Added admin No Build Zones. Just spawn a No-Build Zone sign to prevent any players from building within a 60-meter radius of the sign (Distance can be configured in BBP_Settings.json).</li>
 <li>This is great to have in military zones where you don't want bases being built or trader zones as another example.</li>
 
 <h1>AGAIN</h1> <h2>Plots are a heavy WIP, we just figured out how to do this yesterday, so we need your feedback on how to improve it.</h2>
