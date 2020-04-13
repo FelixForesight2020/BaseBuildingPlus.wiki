@@ -4,7 +4,7 @@ Your types.xml is a file on your DayZ server that defines all the loot and AI sp
 If you have any issues with items despawning or zombies and/or loot not spawning in the world, you most likely have any error somewhere in your types.xml file.
 
 
-
+##
 ## Where is my types.xml file?
 Your types.xml file is located in your mission folder:
 ### For Chernarus:
@@ -13,16 +13,14 @@ _Your DayZ server/mpmissions/dayzOffline.chernarusplus/db/types.xml_
 _Your DayZ server/mpmissions/dayzOffline.enoch/db/types.xml_
 
 
-
+##
 ## How do I merge my types.xml with the BaseBuildingPlus types.xml?
 1. Open the example types.xml file located inside the mod (in the info folder) and copy all the contents.
 2. Open your types.xml located in your mission folder.
 3. Scroll to the end of the file and paste the contents just before the final line.
 
-PASTE HERE
-</types>
 
-
+##
 ## Common types.xml mistakes
 1. Replacing your types.xml with a mod example types.xml instead of merging the contents.
 - Always merge new types.xml files, don't replace the whole file with an example from a mod.
@@ -34,6 +32,7 @@ PASTE HERE
 - Be very careful when editing values in your types.xml file! One small typo like an extra space or a missing bracket can break the file and it can be a nightmare trying to find that error. You can use an XML validator like the one linked below to help find any errors.
 
 
+##
 ## XML Validator
 XML Validator is easy to use XML Validate tool. Copy, Paste, and Validate.
 
