@@ -4,9 +4,9 @@ Your types.xml is a file on your DayZ server that defines all the loot and AI sp
 
 ## Where is my types.xml file?
 Your types.xml file is located in your mission folder:
-**For Chernarus:**
+### For Chernarus:
 _Your DayZ server/mpmissions/dayzOffline.chernarusplus/db/types.xml_
-**For Livonia:**
+### For Livonia:
 _Your DayZ server/mpmissions/dayzOffline.enoch/db/types.xml_
 
 
@@ -15,7 +15,7 @@ _Your DayZ server/mpmissions/dayzOffline.enoch/db/types.xml_
 2. Open your types.xml located in your mission folder.
 3. Scroll to the end of the file and paste the contents just before the final line.
 
->>PASTE HERE<<
+>PASTE HERE<
 </types>
 
 
