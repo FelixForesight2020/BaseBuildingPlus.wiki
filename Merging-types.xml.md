@@ -26,8 +26,8 @@ _Your DayZ server/mpmissions/dayzOffline.enoch/db/types.xml_
 - Always merge new types.xml entries, don't replace the whole file with an example from a mod.
 2. Forgeting to copy new items to your types.xml after a mod update.
 - Check that you have the all the latest items after a mod update.
-3. Adding extra <types> and/or </types> tags.
-- Sometimes mods include these tags in their example types.xml files. You should only have one opening <types> tag at the start of the file and one closing </types> tag at the end of the file. Adding any extra will break the file.
+3. Adding extra `<types>` and/or `</types>` tags.
+- Sometimes mods include these tags in their example types.xml files. You should only have one opening `<types>` tag at the start of the file and one closing `</types>` tag at the end of the file. Adding any extra will break the file.
 4. Typos.
 - Be very careful when editing values in your types.xml file! One small typo like an extra space or a missing bracket can break the file and it can be a nightmare trying to find that error. You can use an XML validator like the one linked below to help find any errors.
 
