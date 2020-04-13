@@ -23,7 +23,7 @@ _Your DayZ server/mpmissions/dayzOffline.enoch/db/types.xml_
 ##
 ## Common types.xml mistakes
 1. Replacing your types.xml with a mod example types.xml instead of merging the contents.
-- Always merge new types.xml files, don't replace the whole file with an example from a mod.
+- Always merge new types.xml entries, don't replace the whole file with an example from a mod.
 2. Forgeting to copy new items to your types.xml after a mod update.
 - Check that you have the all the latest items after a mod update.
 3. Adding extra <types> and/or </types> tags.
