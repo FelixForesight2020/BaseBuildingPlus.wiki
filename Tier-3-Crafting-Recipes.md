@@ -391,7 +391,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <td>0</td>
 <td>2</td>
 <td>1</td>
-<td>Hatchet/Hammer</td>
+<td>Shovel</td>
 </tr>
 <tr>
 <td>Right Door</td>
