@@ -1,7 +1,9 @@
 <h1>Pillars</h1>
-<p>Pillars are multi-tier, meaning you can build T1, T2 and T3 pillars from the Pillar Kit. The Base is bolded since you have to build that first with a shovel. 
+<p>Pillars are multi-tier, meaning you can build T1, T2 and T3 pillars from the Pillar Kit. 
 
-You DO NOT need the exact amount of materials to build. You can put as many materials as the slot can hold, build then take out what is left.  </p>
+Dig the Base first with a shovel. 
+
+You DO NOT need the exact amount of materials to build. You can put as many materials as the slot can hold, build then take out what is left.</p>
 
 <h2>Pillar</h2>
 <table>
