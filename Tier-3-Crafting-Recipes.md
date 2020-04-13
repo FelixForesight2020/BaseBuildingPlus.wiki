@@ -247,7 +247,7 @@ You DO NOT need the exact amount of materials to build. You can put as many mate
 <tbody>
 <tr>
 <td>Concrete Floor</td>
-<td>2</td>
+<td>1</td>
 <td>5</td>
 <td>20</td>
 <td>0</td>
