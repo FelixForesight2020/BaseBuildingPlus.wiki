@@ -1,7 +1,7 @@
 ## What is my types.xml file?
 Your types.xml is a file on your DayZ server that defines all the loot and AI spawns in the map. 
 
-If you have any issues with items despawning or zombies and/or loot not spawning in the world, you most likely have an error somewhere in your types.xml file.
+If you have any issues with items despawning or loot and/or zombies not spawning in the world, you most likely have an error somewhere in your types.xml file.
 
 
 ##
