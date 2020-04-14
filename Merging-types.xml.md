@@ -20,7 +20,6 @@ _Your DayZ server/mpmissions/dayzOffline.enoch/db/types.xml_
 3. Scroll to the end of the file and paste the contents just before the final line.
 
 `>>PASTE HERE<<`
-
 `</types>`
 
 
