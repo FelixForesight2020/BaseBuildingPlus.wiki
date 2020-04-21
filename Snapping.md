@@ -23,6 +23,7 @@ Make sure you select 'Snapping On' before you start placing, to prevent all item
 ### Advance rotation
 * Three buttons on the left side of the snapping wheel allow you to rotate the objects in roll, pitch and yaw.
 * Roll is the dayz default rotation.
+* Rotation won't work while the snapping lock is toggled on.
 * **IF THE BUTTONS DO NOT WORK FOR YOU THE SERVER YOU ARE PLAYING ON HAS DISABLED ADVANCE ROTATION**
 
 ### Quick tips
