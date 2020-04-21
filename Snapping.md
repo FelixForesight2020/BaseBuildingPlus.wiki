@@ -32,4 +32,4 @@ Make sure you select 'Snapping On' before you start placing, to prevent all item
 * More tips will come.
 
 ### Short summary of how it works.
-* Each base-building object from BBP has "snapping points". **Snapping points** in this mods definition are memory positions that are predefined and set specifically for each model. These points are used to position and lock the hologram of the kit in your hand. You can then rotate with the mouse wheel to correctly snap the hologram object to the base building object you want it snapped too.  
+* Each base-building object from BBP has "snapping points". **Snapping points** in this mods definition are memory positions that are predefined and set specifically for each model. These points are used to position and lock the hologram of the kit in your hand. You can then rotate with the mouse wheel to correctly snap the hologram object to the base building object you want it snapped to.  
