@@ -19,7 +19,7 @@ Update your types.xml file by including the items from the example file included
     "g_BBPInventoryToggle": 0, 			0 = OFF 1 = ON
     "g_BBPBarbedWireRemoveOutside": 1, 		0 = NO 1 = YES
     "g_BBPCementMixerTime": 252, 			VALUES CAN BE BETWEEN 0 - 1000 (seconds)
-    "g_BBPCementMixerLocations"			ADD OR REMOVE CEMENT MIXER LOCATIONS
+    "g_CementMixerLocations": []			ADD OR REMOVE CEMENT MIXER LOCATIONS
 
 * "g_BBPRequireLandClaim" = Requires land to be claimed before allowing construction.
 * "g_BBPLandClaimBlockDismantle" = Claiming land blocks the ability to dismantle.
