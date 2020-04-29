@@ -11,7 +11,7 @@
 You can add as many flags as you can afford/find if you want a larger base.</li>
 
 ### More redundant info
-<li>When the Base Flag is enabled, it restricts all players from being able to place any objects in the radius of the flag. So when you are not at your base have it enabled so players cannot build into your base and or boost with barrels etc.</li>
+<li>When the Base Flag is enabled, it restricts all players from being able to place any objects in the radius of the flag. So when you are not at your base, keep Construction Disabled so players cannot build into your base and or boost with barrels etc.</li>
 
 
 <h2> Admin Flag</h2>
