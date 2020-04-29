@@ -2,7 +2,7 @@
 
 ## types.xml
 
-### Update your types.xml file by including the items from the example file included in the mod. Check out the [Merging types.xml](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Merging-types.xml) page for more info.
+Update your types.xml file by including the items from the example file included in the mod. Check out the [Merging types.xml](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Merging-types.xml) page for more info.
 
 ## BBP_Settings.json
 
