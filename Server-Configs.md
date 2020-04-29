@@ -42,13 +42,13 @@
 **Fully compatible with [Codelock](https://steamcommunity.com/workshop/filedetails/?id=1646187754)**
 
 ## Breachingcharge
-**If you would like to use breachingcharge download [this](https://steamcommunity.com/sharedfiles/filedetails/?id=1920610398) with the REQUIRED ITEMS**
+**Fully compatible with [Breachingcharge](https://steamcommunity.com/sharedfiles/filedetails/?id=1827241477)**
 
 ## DisableBaseDestruction
-**Fully compatible with [DisableBaseDestruction](https://steamcommunity.com/sharedfiles/filedetails/?id=1571965849&searchtext=disablebasedestruction)**
+**Fully compatible with [DisableBaseDestruction](https://steamcommunity.com/sharedfiles/filedetails/?id=1571965849)**
 
 ## RaidSchedule
-**Fully compatible with [RaidSchedule](https://steamcommunity.com/sharedfiles/filedetails/?id=1911521285&searchtext=raid)**
+**Fully compatible with [RaidSchedule](https://steamcommunity.com/sharedfiles/filedetails/?id=1911521285)**
 
 
 ### Join the discord if you need any assistance in setting up the mod. [LINK](https://discord.gg/GFeTV7H)
