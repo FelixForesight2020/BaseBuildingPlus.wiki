@@ -1,4 +1,4 @@
-# BBP Config
+# BBP Server Configs
 
 ## types.xml
 
