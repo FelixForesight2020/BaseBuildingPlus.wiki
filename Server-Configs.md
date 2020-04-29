@@ -4,7 +4,7 @@
 
 **Start the server once with the mod loaded to let the config file generate. Then locate your servers profile folder, inside you will find BBP_settings.json**
 
-**Here you can edit the base/admin flags radius, disable and enable both floating placement and advance rotation.**
+**Here you can edit the following values:**
 
     "g_BBPRequireLandClaim": 0,			0 = NO 1 = YES
     "g_BBPLandClaimBlockDismantle": 0,		0 = NO 1 = YES
