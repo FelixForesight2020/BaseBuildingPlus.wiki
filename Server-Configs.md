@@ -8,13 +8,13 @@
 
     "g_BBPRequireLandClaim": 0,			0 = NO 1 = YES
     "g_BBPLandClaimBlockDismantle": 0,		0 = NO 1 = YES
-    "g_BBPLandClaimRadius": 30, 		VALUES CAN BE BETWEEN 0 - 1000 (meters)
+    "g_BBPLandClaimRadius": 30, 			VALUES CAN BE BETWEEN 0 - 1000 (meters)
     "g_BBPAdminLandClaimRadius": 100, 		VALUES CAN BE BETWEEN 0 - 1000 (meters)
-    "g_BBPFloatingPlacement": 0, 		0 = OFF 1 = ON
+    "g_BBPFloatingPlacement": 0, 			0 = OFF 1 = ON
     "g_BBPAdvanceRotation": 0, 			0 = OFF 1 = ON
     "g_BBPInventoryToggle": 0, 			0 = OFF 1 = ON
     "g_BBPBarbedWireRemoveOutside": 1, 		0 = NO 1 = YES
-    "g_BBPCementMixerTime": 252, 		VALUES CAN BE BETWEEN 0 - 1000 (seconds)
+    "g_BBPCementMixerTime": 252, 			VALUES CAN BE BETWEEN 0 - 1000 (seconds)
     "g_BBPCementMixerLocations"			ADD OR REMOVE CEMENT MIXER LOCATIONS
 
 * "g_BBPRequireLandClaim" = Requires land to be claimed before allowing construction.
