@@ -88,3 +88,15 @@ Plaster Bucket:
 Batuhan13 
 https://sketchfab.com/3d-models/lospolloshermanos-bucket-d9bbe6d4a7e54d87bb51d518bad2c7c8
 
+Well:
+FlukierJupiter
+https://sketchfab.com/3d-models/well-d8442bc92f224f0ebfa8446a1bca836d
+
+Sofa:
+BlinFriend
+https://sketchfab.com/3d-models/soviet-sofa-15df13d15d9b43ad98ed02bb39d1e7a7
+
+Toilet:
+Yaiyeondurising 
+https://sketchfab.com/3d-models/source-toilet-dirty-531e32a371004849bd72a507aaf81643
+
