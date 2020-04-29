@@ -5,15 +5,28 @@
 **Start the server once with the mod loaded to let the config file generate. Then locate your servers profile folder, inside you will find BBP_settings.json**
 
 **Here you can edit the base/admin flags radius, disable and enable both floating placement and advance rotation.**
-* "g_BBPLandClaimRadius": - radius, meters, in which a plot flag restricts building **(VALUES CAN BE BETWEEN 0 - 1000)**
 
-* "g_BBPAdminLandClaimRadius": - radius, meters, in which an admin flag restricts building **(VALUES CAN BE BETWEEN 0 - 1000)**
+    "g_BBPRequireLandClaim": 0,			0 = NO 1 = YES
+    "g_BBPLandClaimBlockDismantle": 0,		0 = NO 1 = YES
+    "g_BBPLandClaimRadius": 30, 		VALUES CAN BE BETWEEN 0 - 1000 (meters)
+    "g_BBPAdminLandClaimRadius": 100, 		VALUES CAN BE BETWEEN 0 - 1000 (meters)
+    "g_BBPFloatingPlacement": 0, 		0 = OFF 1 = ON
+    "g_BBPAdvanceRotation": 0, 			0 = OFF 1 = ON
+    "g_BBPInventoryToggle": 0, 			0 = OFF 1 = ON
+    "g_BBPBarbedWireRemoveOutside": 1, 		0 = NO 1 = YES
+    "g_BBPCementMixerTime": 252, 		VALUES CAN BE BETWEEN 0 - 1000 (seconds)
+    "g_BBPCementMixerLocations"			ADD OR REMOVE CEMENT MIXER LOCATIONS
 
-* "g_BBPFloatingPlacement": - allows the placement of BBP objects to be placed directly into the air **(0 = OFF 1 = ON)**
-
-* "g_BBPAdvanceRotation": - this allows the rotation of BBP objects on the xyz axis **(0 = OFF 1 = ON)**
-
-more steps will follow soon...
+* "g_BBPRequireLandClaim" = Requires land to be claimed before allowing construction.
+* "g_BBPLandClaimBlockDismantle" = Claiming land blocks the ability to dismantle.
+* "g_BBPLandClaimRadius" = Radius (meters) in which a plot flag restricts building.
+* "g_BBPAdminLandClaimRadius" = Radius (meters) in which an admin flag restricts building.
+* "g_BBPFloatingPlacement" = Allows BBP objects to be placed directly into the air.
+* "g_BBPAdvanceRotation" = Allows the rotation of BBP objects on the xyz axis.
+* "g_BBPInventoryToggle" = Allows toggling BBP inventories with the L key.
+* "g_BBPBarbedWireRemoveOutside" = Allows removal of barbed wire from outside.
+* "g_BBPCementMixerTime" = Time (seconds) to produce concrete bricks.
+* "g_BBPCementMixerLocations" = Default location coordinates. Add or remove if desired.
 
 # Raiding Config
 
