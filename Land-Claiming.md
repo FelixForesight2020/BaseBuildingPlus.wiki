@@ -13,6 +13,8 @@ You can add as many as you can afford/find if you want a larger base.</li>
 ### More redundant info
 <li>When the Base Flag Pole is switched to Construction Disabled, it restricts all players from placing any object within the radius of the pole. So when you are not at your base, keep Construction Disabled so players cannot build into your base and or boost with barrels etc. The Base Flag Pole will default back to Construction Disabled after every server restart as an extra safety precaution.</li>
 
+<li>You can craft a Basic Flag to attach to your Base Flag Pole using a knife and rag.</li>
+
 
 <h2> Admin No-Build Zones</h2>
 
