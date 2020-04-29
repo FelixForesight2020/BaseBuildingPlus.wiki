@@ -1,17 +1,17 @@
 ![BBP Land Claim Flag](https://cdn.discordapp.com/attachments/635657697424834572/662749994088136777/unknown.png)
 
 <h2> How it works and what you need to know</h2>
-<li>To claim a plot of land, you need to place a Base Flag. Once placed, you can disable and enable building within a 30-meter radius via a switch on the Base Flag (Distance can be configured in <a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs">BBP_Settings.json</a>).</li>
+<li>To claim a plot of land, you need to place a Land Claim Kit. Once placed, you can disable and enable building within a 30-meter radius via a switch on the Base Flag Pole (Distance can be configured in <a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs">BBP_Settings.json</a>).</li>
 
-<li>Its purpose is to stop any players from building on your plot of land. The Base Flag is not bound to your character or base. Make sure you secure it.</li>
+<li>Its purpose is to stop any players from building on your plot of land. The Base Flag Pole is not bound to your character or base. Make sure you secure it.</li>
 
 <li>Servers can now make claiming land a requirement, before construction is permitted. This is optional in <a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs">BBP_Settings.json</a>.</li>
 
-<li>Base Flags can currently be destroyed with a sledgehammer or hacksaw. They cannot be moved once placed.
-You can add as many flags as you can afford/find if you want a larger base.</li>
+<li>Base Flag Poles can currently be destroyed with a sledgehammer or hacksaw. They cannot be moved once placed.
+You can add as many as you can afford/find if you want a larger base.</li>
 
 ### More redundant info
-<li>When the Base Flag is enabled, it restricts all players from being able to place any objects in the radius of the flag. So when you are not at your base, keep Construction Disabled so players cannot build into your base and or boost with barrels etc.</li>
+<li>When the Base Flag Poles is switched to Construction Disabled, it restricts all players from placing any objects in the radius of the flag. So when you are not at your base, keep Construction Disabled so players cannot build into your base and or boost with barrels etc. The Base Flag Pole will default back to Construction Disabled after every server restart as an extra safety precaution.</li>
 
 
 <h2> Admin Flag</h2>
