@@ -14,7 +14,7 @@ You can add as many as you can afford/find if you want a larger base.</li>
 <li>When the Base Flag Pole is switched to Construction Disabled, it restricts all players from placing any object within the radius of the pole. So when you are not at your base, keep Construction Disabled so players cannot build into your base and or boost with barrels etc. The Base Flag Pole will default back to Construction Disabled after every server restart as an extra safety precaution.</li>
 
 
-<h2> Admin Flag</h2>
+<h2> Admin No-Build Zones</h2>
 
 ![BBP Admin Land Claim](https://cdn.discordapp.com/attachments/635657697424834572/648257648273260557/20191124194942_1.jpg)
 
