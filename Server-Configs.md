@@ -59,7 +59,7 @@ Update your types.xml file by including the items from the example file included
 # Raiding Config
 
 ## TimeDestruction
-**If you would like raiding on your server, use the amazing [TimeDestruction mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1751210247)**. **This mod allows you to set what tools can raid and how long these tools take to break into BBP objects. A basic config is provided inside the mod.**
+**If you would like more in-depth raiding time options on your server, use the amazing [TimeDestruction mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1751210247)**. **This mod allows you to set what tools can raid and how long these tools take to break into BBP objects. A basic config is provided inside the mod.**
 * **First install the [TimeDestruction mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1751210247) on your server and client, then grab the file Config_TimeDestruction.json provided inside the mod and drop it into your servers profile folder (overwrite the file if one already exists). Yes that simple!**
 
 ## CodeLock
