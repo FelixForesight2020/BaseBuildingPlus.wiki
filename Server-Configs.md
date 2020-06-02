@@ -18,6 +18,18 @@ Update your types.xml file by including the items from the example file included
     "g_BBPAdvanceRotation": 0, 			0 = OFF 1 = ON
     "g_BBPInventoryToggle": 0, 			0 = OFF 1 = ON
     "g_BBPBarbedWireRemoveOutside": 1, 		0 = NO 1 = YES
+    "g_BBPSetInfiniteLifetime": 1, 			REFRESHES BBP ITEM LIFETIMES EVERY SERVER RESTART 
+    "g_BBPEnableTimeDestructionMod": 0, 			SET TO 1 TO IGNORE RAID TIME SETTINGS BELOW
+    "g_BBPRaidOnlyDoors": 0, 			RAID ONLY DOORS, GATES & HATCHES
+    "g_BBPTier1RaidTime": 30, 			TIME TO RAID T1 (seconds)
+    "g_BBPTier2RaidTime": 60, 			TIME TO RAID T2 (seconds)
+    "g_BBPTier3RaidTime": 120, 			TIME TO RAID T3 (seconds)
+    "g_BBPTier1RaidToolDamage": 25, 			DAMAGE TO T1 RAID TOOL
+    "g_BBPTier2RaidToolDamage": 50, 			DAMAGE TO T2 RAID TOOL
+    "g_BBPTier3RaidToolDamage": 1000, 			DAMAGE TO T3 RAID TOOL
+    "g_BBPTier1RaidTools": [],			ADD OR REMOVE T1 RAID TOOLS
+    "g_BBPTier2RaidTools": [],			ADD OR REMOVE T2 RAID TOOLS
+    "g_BBPTier3RaidTools": [],			ADD OR REMOVE T3 RAID TOOLS
     "g_BBPCementMixerTime": 252, 			VALUES CAN BE BETWEEN 0 - 1000 (seconds)
     "g_CementMixerLocations": []			ADD OR REMOVE CEMENT MIXER LOCATIONS
 
@@ -29,6 +41,13 @@ Update your types.xml file by including the items from the example file included
 * "g_BBPAdvanceRotation" = Allows the rotation of BBP objects on the xyz axis.
 * "g_BBPInventoryToggle" = Allows toggling BBP inventories with the L key.
 * "g_BBPBarbedWireRemoveOutside" = Allows removal of barbed wire from outside.
+* "g_BBPSetInfiniteLifetime" = Refreshes BBP item lifetime every server restart.
+* "g_BBPEnableTimeDestructionMod" = Enable this to override the BBP raid time settings.
+* "g_BBPRaidOnlyDoors" = Prevents raiding BBP walls, floors, roofs and windows.
+"g_BBPTier1RaidTime"
+"g_BBPTier1RaidTime"
+"g_BBPTier1RaidTime"
+"g_BBPTier1RaidToolDamage"
 * "g_BBPCementMixerTime" = Time (seconds) to produce concrete bricks.
 * "g_BBPCementMixerLocations" = Default location coordinates. Add or remove if desired.
 
