@@ -47,9 +47,9 @@ Update your types.xml file by including the items from the example file included
 * "g_BBPTier1RaidTime" = Time to raid T1
 * "g_BBPTier2RaidTime" = Time to raid T2
 * "g_BBPTier3RaidTime" = Time to raid T3
-* "g_BBPTier1RaidToolDamage" = Damage to tool when raid T1
-* "g_BBPTier2RaidToolDamage" = Damage to tool when raid T2
-* "g_BBPTier3RaidToolDamage" = Damage to tool when raid T3
+* "g_BBPTier1RaidToolDamage" = Damage to tool when raiding T1
+* "g_BBPTier2RaidToolDamage" = Damage to tool when raiding T2
+* "g_BBPTier3RaidToolDamage" = Damage to tool when raiding T3
 * "g_BBPTier1RaidTools" = Tools allowed for raiding T1
 * "g_BBPTier2RaidTools" = Tools allowed for raiding T2
 * "g_BBPTier3RaidTools" = Tools allowed for raiding T3
