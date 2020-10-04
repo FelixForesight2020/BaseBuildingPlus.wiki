@@ -76,5 +76,9 @@ in BBP_Settings.json to allow TimeDestruction to override the BBP raid times.**
 ## RaidSchedule
 **Fully compatible with [RaidSchedule](https://steamcommunity.com/sharedfiles/filedetails/?id=1911521285)**
 
+## Trader
+**Fully compatible with [Trader](https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260)**
+Update your TraderConfig.txt file by including the items from the example file included in the mod.
+
 
 ### Join the discord if you need any assistance in setting up the mod. [LINK](https://discord.gg/GFeTV7H)
