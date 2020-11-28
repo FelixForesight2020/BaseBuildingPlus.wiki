@@ -20,6 +20,7 @@
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Tier-2-Crafting-Recipes">Tier 2 Crafting Recipes</a></li>
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Tier-3-Crafting-Recipes">Tier 3 Crafting Recipes</a></li>
 <li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Pillars">Pillars</a></li>
+<li><a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Crafting-Pictures">Crafting Pictures</a></li>
 </ul>
 
 <h2>
