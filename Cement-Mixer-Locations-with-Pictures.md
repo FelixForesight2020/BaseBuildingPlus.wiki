@@ -1,6 +1,10 @@
 # _`DO NOT GO OFF IN-GAME MAP COORDS`_ 
 
-Cement Mixers are static objects on the map and cannot be moved or crafted. To create Concrete Brick Piles connect a working power source and attach 2 bags of Concrete Mix. Then you can switch on the mixer. It will start spinning and after a few minutes you will have 8 Concrete Brick Piles.
+Cement Mixers are static objects on the map and cannot be moved or crafted. 
+
+They will be spawned in the default locations pictured below. Server owners can adjust the locations by editing the spawn co-ordinates in BBP_Settings.json. NOTE: They cannot currently be spawned with admin tools or via the init.c file. This will be fixed in the next big update.
+
+To create Concrete Brick Piles connect a working power source and attach 2 bags of Concrete Mix. Then you can switch on the mixer. It will start spinning and after a few minutes you will have 8 Concrete Brick Piles.
 
 Below are the default Cement Mixer locations:
 
