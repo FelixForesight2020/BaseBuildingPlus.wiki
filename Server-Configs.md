@@ -10,6 +10,8 @@ Update your types.xml file by including the items from the example file included
 
 **Here you can edit the following values:**
 
+    "g_BBPDisableCraftVanillaFence": 0,         0 = NO 1 = YES
+    "g_BBPDisableCraftVanillaWatchtower": 0,    0 = NO 1 = YES
     "g_BBPRequireLandClaim": 0,			0 = NO 1 = YES
     "g_BBPLandClaimBlockDismantle": 0,		0 = NO 1 = YES
     "g_BBPLandClaimRadius": 30, 			VALUES CAN BE BETWEEN 0 - 1000 (meters)
@@ -33,6 +35,8 @@ Update your types.xml file by including the items from the example file included
     "g_BBPCementMixerTime": 252, 			VALUES CAN BE BETWEEN 0 - 1000 (seconds)
     "g_CementMixerLocations": []			ADD OR REMOVE CEMENT MIXER LOCATIONS
 
+* "g_BBPDisableCraftVanillaFence" = Disables ability to craft the vanilla fence.
+* "g_BBPDisableCraftVanillaWatchtower" = Disables ability to craft vanilla watchtower.
 * "g_BBPRequireLandClaim" = Requires land to be claimed before allowing construction.
 * "g_BBPLandClaimBlockDismantle" = Claiming land blocks the ability to dismantle.
 * "g_BBPLandClaimRadius" = Radius (meters) in which a plot flag restricts building.
@@ -42,7 +46,7 @@ Update your types.xml file by including the items from the example file included
 * "g_BBPInventoryToggle" = Allows toggling BBP inventories with the L key.
 * "g_BBPBarbedWireRemoveOutside" = Allows removal of barbed wire from outside.
 * "g_BBPSetInfiniteLifetime" = Refreshes BBP item lifetime every server restart.
-* "g_BBPEnableTimeDestructionMod" = Enable this to override the BBP raid time settings.
+* "g_BBPEnableTimeDestructionMod" = Enable this to add the destroy action to vanilla parts. Uses the default vanilla destroy time or those set in TimeDestruction mod. 
 * "g_BBPRaidOnlyDoors" = Raid only doors, gates and hatches.
 * "g_BBPTier1RaidTime" = Time to raid T1
 * "g_BBPTier2RaidTime" = Time to raid T2
@@ -66,6 +70,7 @@ in BBP_Settings.json to allow TimeDestruction to override the BBP raid times.**
 
 ## CodeLock
 **Fully compatible with [Codelock](https://steamcommunity.com/workshop/filedetails/?id=1646187754)**
+NOTE: CodeLock is currently a dependency. If for any reason you don't want CodeLock mod, use [this](https://steamcommunity.com/sharedfiles/filedetails/?id=2308722412) instead:
 
 ## Breachingcharge
 **Fully compatible with [Breachingcharge](https://steamcommunity.com/sharedfiles/filedetails/?id=1827241477)**
