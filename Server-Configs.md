@@ -58,7 +58,7 @@ Update your types.xml file by including the items from the example file included
 * "g_BBPTier2RaidTools" = Tools allowed for raiding T2
 * "g_BBPTier3RaidTools" = Tools allowed for raiding T3
 * "g_BBPCementMixerTime" = Time (seconds) to produce concrete bricks.
-* "g_BBPCementMixerLocations" = Default location coordinates. Add or remove if desired.
+* "g_BBPCementMixerLocations" = Default location coordinates. Add, change or remove if desired.
 
 # Raiding Config
 
