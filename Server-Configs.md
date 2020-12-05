@@ -10,8 +10,8 @@ Update your types.xml file by including the items from the example file included
 
 **Here you can edit the following values:**
 
-    "g_BBPDisableCraftVanillaFence": 0,         0 = NO 1 = YES
-    "g_BBPDisableCraftVanillaWatchtower": 0,    0 = NO 1 = YES
+    "g_BBPDisableCraftVanillaFence": 0,             0 = NO 1 = YES
+    "g_BBPDisableCraftVanillaWatchtower": 0,        0 = NO 1 = YES
     "g_BBPRequireLandClaim": 0,			0 = NO 1 = YES
     "g_BBPLandClaimBlockDismantle": 0,		0 = NO 1 = YES
     "g_BBPLandClaimRadius": 30, 			VALUES CAN BE BETWEEN 0 - 1000 (meters)
