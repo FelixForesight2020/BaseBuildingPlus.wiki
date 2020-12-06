@@ -68,9 +68,12 @@ Update your types.xml file by including the items from the example file included
 "g_BBPEnableTimeDestructionMod": 1,
 in BBP_Settings.json to allow TimeDestruction to override the BBP raid times.**
 
+NOTE: TimeDestruction hasn't been updated for a while. DayZ changed the way bases are destroyed and I can't guarantee it still works. BBP parts now use the raiding times set in BBP_Settings.json, so you do not need the example Config_TimeDestruction.json provided inside the @BaseBuildingPlus/info folder. You can still set "g_BBPEnableTimeDestructionMod": 1, if you want to add the destroy action to vanilla parts. It will use the vanilla destroy time by default, so if TimeDestruction isn't working for you, you will need to mod the vanilla default destroy time. 
+
 ## CodeLock
 **Fully compatible with [Codelock](https://steamcommunity.com/workshop/filedetails/?id=1646187754)**
-NOTE: CodeLock is currently a dependency. If for any reason you don't want CodeLock mod, use [this](https://steamcommunity.com/sharedfiles/filedetails/?id=2308722412) instead:
+
+NOTE: CodeLock is currently a dependency. If for any reason you don't want CodeLock mod, use [this](https://steamcommunity.com/sharedfiles/filedetails/?id=2308722412) instead.
 
 ## Breachingcharge
 **Fully compatible with [Breachingcharge](https://steamcommunity.com/sharedfiles/filedetails/?id=1827241477)**
