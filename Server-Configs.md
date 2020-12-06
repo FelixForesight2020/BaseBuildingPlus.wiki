@@ -38,7 +38,7 @@ Update your types.xml file by including the items from the example file included
 * "g_BBPDisableCraftVanillaFence" = Disables ability to craft the vanilla fence.
 * "g_BBPDisableCraftVanillaWatchtower" = Disables ability to craft vanilla watchtower.
 * "g_BBPRequireLandClaim" = Requires land to be claimed before allowing construction.
-* "g_BBPLandClaimBlockDismantle" = Land claim flag also blocks the ability to dismantle.
+* "g_BBPLandClaimBlockDismantle" = Land claim flag also blocks the ability to dismantle (with construction disabled).
 * "g_BBPLandClaimRadius" = Radius (meters) in which a plot flag restricts building.
 * "g_BBPAdminLandClaimRadius" = Radius (meters) in which an admin flag restricts building.
 * "g_BBPFloatingPlacement" = Allows BBP objects to be placed directly into the air.
