@@ -33,7 +33,7 @@ Update your types.xml file by including the items from the example file included
     "g_BBPTier2RaidTools": [],			ADD OR REMOVE T2 RAID TOOLS
     "g_BBPTier3RaidTools": [],			ADD OR REMOVE T3 RAID TOOLS
     "g_BBPCementMixerTime": 252, 			VALUES CAN BE BETWEEN 0 - 1000 (seconds)
-    "g_CementMixerLocations": []			ADD OR REMOVE CEMENT MIXER LOCATIONS
+    "g_CementMixerLocations": []			ADD, REMOVE OR EDIT CEMENT MIXER LOCATIONS
 
 * "g_BBPDisableCraftVanillaFence" = Disables ability to craft the vanilla fence.
 * "g_BBPDisableCraftVanillaWatchtower" = Disables ability to craft vanilla watchtower.
