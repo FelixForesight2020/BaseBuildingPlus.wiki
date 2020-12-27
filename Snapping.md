@@ -4,10 +4,10 @@
 ### Step 1: Press the Down Arrow Key to activate snapping.
 ### Step 2: Look at the BBP object you want to snap to.
 ### Step 3: Use the Scroll Wheel to cycle between each snapping point.
-
+--------------------------
 ### Step 4 (Optional): Press the Down Arrow Key again to enable Scroll Wheel rotation while snapped.
 ### Step 5 (Optional): Press the Down Arrow Key again to deactivate snapping.
-
+--------------------------
 ## Video showing off the new snapping
 # [New Snapping Tutorial Video](https://youtu.be/U6V1ItF1Lec)
  
