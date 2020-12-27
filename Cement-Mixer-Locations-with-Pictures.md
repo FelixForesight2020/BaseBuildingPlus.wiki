@@ -4,7 +4,7 @@ Cement Mixers are static objects on the map and cannot be moved or crafted.
 
 They will be spawned in the default locations pictured below. Server owners can adjust the locations by editing the spawn coordinates in <a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs">BBP_Settings.json</a>. 
 
-NOTE: They can now also be spawned with admin tools or via the init.c file using the classname BBP_Cement_Mixer.
+NOTE: They can now also be spawned with admin tools or via the init.c file using the classname BBP_Cement_Mixer. BEWARE: If you use the init.c method to spawn, remember to remove the spawn code after the server has booted once to avoid duplicated mixers.
 
 To create Concrete Brick Piles connect a working power source and attach 2 bags of Concrete Mix. Then you can switch on the mixer. It will start spinning and after a few minutes you will have 8 Concrete Brick Piles.
 
