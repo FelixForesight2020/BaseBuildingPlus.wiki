@@ -11,6 +11,7 @@
 You can add as many as you can afford/find if you want a larger base.</li>
 
 ### More redundant info
+<li>By default Land Claim Kits will spawn in the map as loot. This can be disabled by setting the nominal and min values in <a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs">types.xml</a> to 0. Servers using Trader mod can add them to traders using the example TaderConfig.txt included in the info folder.</li>
 <li>You can craft a Basic Flag to attach to your Base Flag Pole using a knife and rag.</li>
 
 <li>When the Base Flag Pole is switched to Construction Disabled, it restricts all players from placing any object within the radius of the pole. So when you are not at your base, keep Construction Disabled so players cannot build into your base and or boost with barrels etc. The Base Flag Pole will default back to Construction Disabled after every server restart as an extra safety precaution.</li>
