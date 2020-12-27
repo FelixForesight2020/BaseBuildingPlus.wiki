@@ -20,7 +20,7 @@ Update your types.xml file by including the items from the example file included
     "g_BBPAdvanceRotation": 0, 			0 = OFF 1 = ON
     "g_BBPInventoryToggle": 0, 			0 = OFF 1 = ON
     "g_BBPBarbedWireRemoveOutside": 1, 		0 = NO 1 = YES
-    "g_BBPSetInfiniteLifetime": 1, 			0 = NO 1 = YES 
+    "g_BBPSetInfiniteLifetime": 0, 			0 = NO 1 = YES 
     "g_BBPEnableTimeDestructionMod": 0, 		0 = NO 1 = YES
     "g_BBPRaidOnlyDoors": 0, 			0 = NO 1 = YES
     "g_BBPTier1RaidTime": 30, 			TIME TO RAID T1 (seconds)
