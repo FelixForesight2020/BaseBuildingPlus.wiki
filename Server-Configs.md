@@ -81,7 +81,7 @@ NOTE: CodeLock is currently a dependency. If for any reason you don't want CodeL
 ## DisableBaseDestruction
 **Fully compatible with [DisableBaseDestruction](https://steamcommunity.com/sharedfiles/filedetails/?id=1571965849)**
 
-NOTE: You can now disable the destruction of BBP parts in <a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs#bbp_settingsjson">BBP_Settings.json</a>). If you want to completey disable BBP base destruction, you need to remove all the raid tools, like in the example below (CodeLocks and Breachingcharges have their own destruction config files and are not affected by these settings):
+NOTE: You can now disable the destruction of BBP parts in <a href="https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Server-Configs#bbp_settingsjson">BBP_Settings.json</a>. If you want to completey disable BBP base destruction, you need to remove all the raid tools, like in the example below (CodeLocks and Breachingcharges have their own destruction config files and are not affected by these settings):
 
     "g_BBPTier1RaidTools": [], 
     "g_BBPTier2RaidTools": [], 
