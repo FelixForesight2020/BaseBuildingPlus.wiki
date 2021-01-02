@@ -2,6 +2,8 @@
 <p>To craft a well, you first need to find a Well Bucket, a Rope and a Shovel. 
 Make sure the Well Bucket inventory is empty and combine with the Rope to create a Well Kit. Use the kit to place the well in a location of your choice. You can then use the Shovel to begin building. </p>
 
+<p>Servers can disable well crafting by not adding BBP_Well_Bucket to the loot economy in types.xml</p>
+
 <h2>Well</h2>
 <table>
 <thead>
