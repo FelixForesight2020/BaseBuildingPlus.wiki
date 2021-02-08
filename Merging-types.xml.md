@@ -15,7 +15,7 @@ _Your DayZ server/mpmissions/dayzOffline.enoch/db/types.xml_
 
 ##
 ## How do I merge my types.xml with the BaseBuildingPlus types.xml?
-1. Open the example types.xml file located inside the mod (in the info folder) and copy all the contents.
+1. Open the example types.xml file located inside the mod (_@BaseBuildingPlus/info_) and copy all the contents.
 2. Open your types.xml located in your mission folder.
 3. Scroll to the end of the file and paste the contents just before the final line.
 
