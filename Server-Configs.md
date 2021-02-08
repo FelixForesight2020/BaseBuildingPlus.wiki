@@ -6,7 +6,7 @@ Update your types.xml file by including the items from the example file included
 
 ## BBP_Settings.json
 
-**Start the server once with the mod loaded to let the config file generate. Then locate your [server's -profiles folder](https://community.bistudio.com/wiki/DayZ:Server_Configuration#Launch_Parameters) (the location and name of this will vary depending on your hosting / launch parameters). Inside you will find BBP_Settings.json**
+**Start the server once with the mod loaded to let the config file generate. Then locate your server's [-profiles folder](https://community.bistudio.com/wiki/DayZ:Server_Configuration#Launch_Parameters) (the location and name of this will vary depending on your hosting / launch parameters). Inside you will find BBP_Settings.json**
 
 **Here you can edit the following values:**
 
